@@ -3,5 +3,5 @@ node_modules/
 .browser-cache/
 test-results/
 playwright-report/
-
+tmp
 .tmp/
