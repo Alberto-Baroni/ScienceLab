@@ -2,7 +2,7 @@
   "name": "physiclab",
   "version": "0.6.0",
   "private": true,
-  "description": "ScienceLab: fisica, chimica, matematica, informatica e biologia per il liceo",
+  "description": "ScienceLab: scienze per il liceo e finanza personale interattiva",
   "scripts": {
     "start": "node server.cjs",
     "test": "npm run build && node --test tests/*.test.cjs",

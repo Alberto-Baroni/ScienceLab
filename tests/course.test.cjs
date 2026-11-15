@@ -8,9 +8,9 @@ test('Ogni motore ha scene specifiche e risultati finiti ai livelli e ai bordi',
   for(const p of params){const r=c.CourseEngine.evaluate(m.id,p);assert.ok(r.values.every(v=>Number.isFinite(v[1])),m.id);assert.equal(r.work.length,3,m.id);const svg=c.CourseVisuals.render(m.id,p);assert.ok(svg.includes('data-scene-kind="'+m.visual+'"'),m.id);assert.ok(!/undefined|NaN|Infinity/.test(svg),m.id);checked++;}
  }assert.ok(checked>800);
 });
-test('Cinque cataloghi: collegamenti, casi, formulari e curricoli coerenti',()=>{
+test('Sei cataloghi: collegamenti, casi, formulari e curricoli coerenti',()=>{
  const c=fixture(),ids=new Set();let total=0;
- for(const subject of ['physics','chemistry','mathematics','computing','biology']){
+ for(const subject of ['physics','chemistry','mathematics','computing','biology','finance']){
   const cat=c.ScienceCatalogs[subject];assert.equal(cat.years.length,5);assert.equal(cat.caseCount,cat.labs.length*3);
   for(const lab of cat.labs){assert.ok(!ids.has(lab.id));ids.add(lab.id);assert.ok(cat.knowledge[lab.id]);if(lab.course){assert.ok(lab.theory.length>450);for(const cs of cat.cases[lab.id]){const q=cs.question(cs.params);assert.ok(Number.isFinite(q.answer));assert.ok(q.explain.length>15);assert.ok(q.tolerance>0);assert.ok(c.ScienceCatalogs.state(lab.id,cs.params).metrics.length===3);}}total++;}
   for(const year of cat.years)for(const unit of year.units){assert.equal(unit.missing.length,0);for(const id of [...unit.labs,...unit.theory])assert.ok(cat.labs.some(l=>l.id===id),id);}

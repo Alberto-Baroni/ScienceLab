@@ -13,6 +13,15 @@ L'applicazione funziona nel browser, si avvia in locale e non richiede un accoun
 | Matematica | Insiemi e logica, algebra, geometria e modelli matematici interattivi. |
 | Informatica | Algoritmi, programmazione, percorsi C/C++, programmazione a oggetti e mappe di Karnaugh. |
 | Biologia | Metodo scientifico, microscopia, cellule e processi biologici. |
+| Finanza personale | Budget, riserva per imprevisti, interesse composto, inflazione, prestiti, depositi, obbligazioni, azioni, fondi, ETF, previdenza e rischi. |
+
+### FinanceLab
+
+Il corso aggiuntivo di finanza personale comprende **12 laboratori e 36 casi guidati**, organizzati in cinque moduli progressivi. Si apre dalla selezione delle materie oppure da `/?subject=finance`.
+
+La lezione sull’**interesse composto** spiega il reinvestimento degli interessi e il confronto con l’interesse semplice. Il simulatore permette di cambiare capitale iniziale, tasso nominale, durata, frequenza di capitalizzazione, versamenti a fine mese e inflazione. Grafico e tabella annuale distinguono denaro versato, interessi, montante e potere d’acquisto. Sei esempi pratici possono essere caricati direttamente nei controlli, compresi tasso zero e rendimenti negativi.
+
+Le risorse educative di Banca d’Italia e CONSOB sono collegate nella sezione delle fonti. Le simulazioni usano ipotesi dichiarate e non costituiscono previsioni o raccomandazioni di investimento.
 
 ## Funzionalità
 

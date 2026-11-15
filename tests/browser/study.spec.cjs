@@ -1,6 +1,6 @@
 const {test,expect}=require('@playwright/test');
 test('Nuove materie: laboratori completi, cinque classi e progressi',async({page})=>{
- const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('/');await expect(page.locator('.subject-card')).toHaveCount(5);
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('/');await expect(page.locator('.subject-card')).toHaveCount(6);
  for(const [subject,count]of [['mathematics',39],['computing',42],['biology',31]]){
   await page.locator(`[data-subject="${subject}"]`).click();await expect(page.locator('.lab-card')).toHaveCount(count);await page.locator('#curriculum-nav').click();for(let year=1;year<=5;year++){await page.locator(`[data-grade="${year}"]`).click();expect(await page.locator('.curriculum-units [data-lab]').count()).toBeGreaterThan(0);}
   await page.locator('[data-home]').click();await page.locator('.card-open').first().click();await expect(page.locator('#course-scene svg')).toBeVisible();await expect(page.locator('.metric')).toHaveCount(3);await page.locator('[data-tab="theory"]').first().click();await expect(page.locator('.formula-table tbody tr')).toHaveCount(3);await expect(page.locator('.study-quiz')).toHaveCount(4);

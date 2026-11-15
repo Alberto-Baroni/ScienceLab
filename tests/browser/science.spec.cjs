@@ -1,6 +1,6 @@
 const {test,expect}=require('@playwright/test');
-test('Home: cinque materie, cinque classi reali e funzionamento senza richieste esterne',async({page})=>{
- const remote=[];page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4173')&&!r.url().startsWith('data:'))remote.push(r.url());});await page.goto('/');await expect(page.locator('.subject-card')).toHaveCount(5);await page.screenshot({path:'anteprima-sciencelab.png',fullPage:true});
+test('Home: sei materie, cinque classi reali e funzionamento senza richieste esterne',async({page})=>{
+ const remote=[];page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4173')&&!r.url().startsWith('data:'))remote.push(r.url());});await page.goto('/');await expect(page.locator('.subject-card')).toHaveCount(6);await page.screenshot({path:'anteprima-sciencelab.png',fullPage:true});
  for(const [subject,count]of [['physics',88],['chemistry',46]]){await page.locator(`[data-subject="${subject}"]`).click();await expect(page.locator('.lab-card')).toHaveCount(count);await page.locator('#curriculum-nav').click();for(let year=1;year<=5;year++){await page.locator(`[data-grade="${year}"]`).click();expect(await page.locator('.curriculum-unit [data-lab]').count()).toBeGreaterThan(0);await expect(page.locator('.curriculum-units')).not.toContainText('da sviluppare');}await page.locator('#subjects-nav').click();}expect(remote).toEqual([]);
 });
 for(const subject of ['physics','chemistry'])test(`${subject}: ogni nuovo laboratorio, tutti i livelli, formule e estremi dei controlli`,async({page})=>{
