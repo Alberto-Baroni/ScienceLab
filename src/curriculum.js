@@ -1,0 +1,49 @@
+/* Programma fornito dall’utente: la distribuzione per anno è quella richiesta. */
+window.Curriculum=(()=>{
+const unit=(id,title,topics,labs=[],theory=[],missing=[])=>({id,title,topics,labs,theory,missing});
+const years=[
+ {year:1,title:'Introduzione, misura e statica',units:[
+  unit('misurazione','Metodo scientifico e misurazione',['Grandezze fisiche e SI','Notazione scientifica e cifre significative','Errori sistematici e accidentali','Portata e sensibilità degli strumenti'],['misure','dimensioni'],['misure','dimensioni'],['Laboratorio dedicato a portata, sensibilità e taratura degli strumenti']),
+  unit('matematica','Matematica per la fisica',['Proporzionalità diretta e inversa','Tabelle e rappresentazioni grafiche'],[],[],['Laboratorio dedicato alle relazioni di proporzionalità']),
+  unit('vettori-base','Vettori',['Somma e differenza','Versori e scomposizione cartesiana'],['vettori'],['vettori']),
+  unit('statica','Forze, equilibrio e macchine semplici',['Equilibrio del punto materiale e del corpo rigido','Momenti delle forze','Leve di primo, secondo e terzo genere','Carrucola fissa, mobile e paranco'],['newton','leva','leva-secondo','leva-terzo','carrucola-fissa','carrucola-mobile','paranco'],['newton','leva','leva-secondo','leva-terzo','carrucola-fissa','carrucola-mobile','paranco'],['Equilibrio generale con più forze e funi inclinate']),
+  unit('fluidi','Statica dei fluidi',['Pressione e principio di Pascal','Legge di Stevino e vasi comunicanti','Spinta di Archimede'],['pressione','stevino','pascal','manometro','nave'],['pressione','stevino','pascal','manometro','nave'])
+ ]},
+ {year:2,title:'Cinematica, dinamica e termologia',units:[
+  unit('cinematica','Descrivere e confrontare i moti',['MRU e moto uniformemente accelerato','Moto circolare e armonico','Moti nel piano, caduta e lancio parabolico','Incontri, inseguimenti, frenata e moto a tratti'],['rettilineo','proiettile','circolare','armonico','incontro','inseguimento','frenata','caduta','verticale','viaggio','pozzo'],['rettilineo','proiettile','circolare','armonico']),
+  unit('dinamica','Principi della dinamica e forze',['Tre principi di Newton','Peso, attrito e forza elastica','Applicazione: razzo verticale ideale'],['newton','armonico','razzo'],['newton','armonico','razzo']),
+  unit('energia','Lavoro ed energia',['Lavoro e potenza','Energia cinetica, potenziale ed elastica','Conservazione dell’energia meccanica'],['energia','armonico'],['energia','armonico','prodotti']),
+  unit('termologia','Termologia e gas',['Temperatura e calore','Calorimetria e passaggi di stato','Leggi di Boyle, Charles e Gay-Lussac'],[],[],['Simulazioni, esercizi e formulario di termologia e gas']),
+  unit('ottica-geometrica','Ottica geometrica',['Riflessione e rifrazione','Specchi e lenti'],[],[],['Banco ottico, raggi, immagini ed esercizi'])
+ ]},
+ {year:3,title:'Dinamica avanzata e relatività classica',units:[
+  unit('rotazioni','Corpo rigido e conservazioni',['Momento angolare e momento d’inerzia','Huygens-Steiner e rotolamento','Condizioni generali di equilibrio'],['rotolamento','leva','leva-secondo','leva-terzo'],['rotolamento','leva','prodotti'],['Rotazione su asse fisso e conservazione del momento angolare in una scena autonoma']),
+  unit('urti','Impulso e quantità di moto',['Teorema dell’impulso','Conservazione della quantità di moto','Urti elastici e anelastici'],['urti'],['urti'],['Urti obliqui e diagrammi forza-tempo interattivi']),
+  unit('gravitazione','Gravitazione universale',['Legge di Newton','Campo e potenziale gravitazionale','Leggi di Keplero'],[],['energia'],['Simulazione di orbite e leggi di Keplero']),
+  unit('riferimenti','Relatività classica',['Sistemi inerziali e non inerziali','Trasformazioni galileiane','Forza centrifuga e Coriolis'],['relativo','navigazione'],['relativo','navigazione'],['Riferimenti rotanti e forze apparenti in una scena dedicata']),
+  unit('termodinamica','Teoria cinetica e termodinamica',['Modello microscopico dei gas','Primo principio della termodinamica','Isocora, isobara, isotermica e adiabatica'],[],[],['Gas microscopico, diagrammi p-V e bilanci energetici'])
+ ]},
+ {year:4,title:'Onde, ottica ed elettromagnetismo',units:[
+  unit('onde','Onde e acustica',['Ampiezza, periodo, frequenza e lunghezza d’onda','Onde sonore ed effetto Doppler','Interferenza e diffrazione'],[],[],['Laboratori di onde e suono']),
+  unit('ottica-fisica','Ottica ondulatoria',['Natura ondulatoria della luce','Interferenza e diffrazione luminosa'],[],[],['Esperimenti con fenditure e figure di diffrazione']),
+  unit('elettrostatica','Elettrostatica',['Carica e legge di Coulomb','Campo e potenziale elettrico','Condensatori'],[],[],['Cariche, linee di campo e condensatori']),
+  unit('circuiti','Corrente elettrica e circuiti',['Corrente continua e leggi di Ohm','Serie e parallelo','Effetto Joule e circuiti RC'],[],[],['Banco dei circuiti e transitori RC']),
+  unit('magnetismo','Magnetismo',['Campo magnetico','Forza di Lorentz','Forza su un conduttore percorso da corrente','Legge di Ampère'],[],[],['Campi, particelle cariche e conduttori'])
+ ]},
+ {year:5,title:'Induzione, relatività e fisica moderna',units:[
+  unit('induzione','Induzione elettromagnetica',['Flusso magnetico e legge di Faraday-Neumann-Lenz','Autoinduzione e mutua induzione','Generatori e trasformatori'],[],[],['Bobine, flusso variabile e trasformatori']),
+  unit('maxwell','Maxwell e onde elettromagnetiche',['Sintesi dell’elettromagnetismo','Spettro elettromagnetico','Energia e polarizzazione'],[],[],['Onde elettromagnetiche e polarizzazione']),
+  unit('relativita','Relatività ristretta',['Postulati di Einstein','Dilatazione dei tempi e contrazione delle lunghezze','Equivalenza massa-energia'],[],[],['Orologi relativistici e trasformazioni di Lorentz']),
+  unit('moderna','Fisica quantistica e nucleare',['Radiazione del corpo nero','Effetto fotoelettrico e dualismo onda-particella','Atomo di Bohr','Fissione e fusione'],[],[],['Laboratori di quantistica e fisica nucleare'])
+ ]}
+];
+const labById=id=>window.LABS.find(l=>l.id===id);
+function available(grade){return [...new Set(grade.units.flatMap(u=>u.labs))];}
+for(const lab of window.LABS)lab.years=years.filter(y=>y.units.some(u=>u.labs.includes(lab.id)||u.theory.includes(lab.id))).map(y=>y.year);
+const state=u=>u.missing.length?(u.labs.length||u.theory.length?'partial':'planned'):'interactive';
+const labels={interactive:'Laboratori disponibili',partial:'Copertura parziale',planned:'Da sviluppare'};
+const escape=s=>window.LearningContent.escape(s);
+function render(year,progress={}){const grade=years.find(y=>y.year===year)||years[0],ids=available(grade),done=ids.filter(id=>progress[id]).length;
+return `<div class="heading-row"><div><span class="eyebrow">PROGRAMMA DEL LICEO · CINQUE ANNI</span><h1>Il tuo percorso di fisica</h1><p class="subtitle">Dalle prime misure alla fisica moderna: scegli una classe per trovare argomenti e attività disponibili.</p></div></div><div class="grade-picker" role="group" aria-label="Classe del liceo">${years.map(y=>`<button class="grade-card ${y.year===grade.year?'selected':''}" data-grade="${y.year}" aria-pressed="${y.year===grade.year}"><strong>${y.year}ª classe</strong><span>${escape(y.title)}</span><small>${available(y).length} laboratori disponibili</small></button>`).join('')}</div><section class="grade-intro"><div><span class="eyebrow">CLASSE ${grade.year}ª</span><h2>${escape(grade.title)}</h2></div><p>${ids.length?`${done} di ${ids.length} laboratori con almeno un’attività completata.`:'Le simulazioni di questa classe sono ancora da sviluppare.'}<br><span>Un laboratorio può essere richiamato in più anni. I contenuti parziali sono indicati esplicitamente.</span></p></section><div class="coverage-legend"><span class="coverage interactive">Laboratori disponibili</span><span class="coverage partial">Copertura parziale</span><span class="coverage planned">Da sviluppare</span></div><section class="curriculum-units" aria-label="Argomenti della classe ${grade.year}">${grade.units.map((u,i)=>`<article class="curriculum-unit" data-unit="${u.id}"><div class="unit-heading"><span class="unit-index">${String(i+1).padStart(2,'0')}</span><h3>${escape(u.title)}</h3><span class="coverage ${state(u)}">${labels[state(u)]}</span></div><ul class="unit-topics">${u.topics.map(t=>`<li>${escape(t)}</li>`).join('')}</ul>${u.labs.length?`<div class="unit-links"><h4>Laboratori interattivi</h4>${u.labs.map(id=>`<button class="secondary" data-lab="${id}">${escape(labById(id).title)} →</button>`).join('')}</div>`:''}${u.theory.length?`<div class="unit-theory"><span>Teoria già consultabile:</span> ${u.theory.map(id=>`<button data-theory-lab="${id}">${escape(labById(id).title)}</button>`).join('')}</div>`:''}${u.missing.length?`<div class="unit-missing"><strong>Da completare</strong><p>${u.missing.map(escape).join(' · ')}</p></div>`:''}</article>`).join('')}</section><section class="lesson curriculum-note"><h2>Programma e copertura della beta</h2><p>I cinque anni sono organizzati secondo la tua distribuzione. La mappa non certifica che tutto il programma sia già implementato: in particolare termologia, ottica, termodinamica, elettromagnetismo e fisica moderna richiedono nuovi laboratori. Le leve e le carrucole restano anche nella sezione “Sistemi e corpi rigidi”.</p><p>Riferimenti consultati per il confronto: <a href="https://www.russell-fontana.edu.it/web/wp-content/uploads/2025/01/PROGRAMMAZIONE_FISICA_SCIENTIFICO.pdf" target="_blank" rel="noopener">programmazione Russell-Fontana</a> e <a href="https://www.liceocalamandrei.edu.it/wp-content/uploads/2024/07/FISICA_PROGRAMMA_SCIENTIFICO_SC.APPLICATE_1_2_3_4_5.pdf" target="_blank" rel="noopener">programma Calamandrei</a>. Le scansioni annuali possono variare tra scuole; qui vale quella indicata dall’utente.</p></section>`;}
+return {years,render,available,state};
+})();

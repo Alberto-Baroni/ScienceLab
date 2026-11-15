@@ -1,0 +1,20 @@
+const {test,expect}=require('@playwright/test');
+test('Carrucole: tre scene 3D con esercizi, teoria e minigiochi',async({page})=>{
+ test.setTimeout(45000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const [id,force]of [['carrucola-fissa',196.2],['carrucola-mobile',98.1],['paranco',98.1]]){
+  await page.goto('/?subject=physics');await page.locator('#search').fill('carrucole');await expect(page.locator('.lab-card')).toHaveCount(3);await page.locator(`.card-open[data-lab="${id}"]`).click();await expect(page.locator('#scene-3d')).toBeVisible();expect(await page.locator('#scene-3d').evaluate(c=>c.getContext('webgl').getError())).toBe(0);await page.locator('.simulation').screenshot({path:`test-results/${id}.png`});
+  await page.getByRole('tab',{name:'03 · La teoria'}).click();await expect(page.locator('#lesson')).toContainText('s_fune = n·h');await page.getByRole('tab',{name:'04 · Minigioco'}).click();await page.locator('[data-number="pull"]').fill(String(force));await page.locator('.customization summary').click();await page.locator('#playback').selectOption('4');await page.locator('#start-game').click();await expect(page.locator('#game-feedback')).toContainText('Obiettivo raggiunto',{timeout:12000});
+ }expect(errors).toEqual([]);
+});
+test('Programma: cinque anni, contenuti interattivi e ritorno al percorso',async({page})=>{
+ await page.goto('/?subject=physics');await page.locator('#curriculum-nav').click();await expect(page.locator('[data-grade]')).toHaveCount(5);await expect(page.locator('[data-unit="statica"]')).toContainText('Carrucola fissa');await page.locator('[data-unit="statica"] [data-lab="carrucola-mobile"]').click();await expect(page.locator('h1')).toContainText('Carrucola mobile');await page.getByRole('button',{name:'Torna ai laboratori'}).click();await expect(page.locator('.grade-card.selected')).toHaveAttribute('data-grade','1');
+ await page.locator('[data-grade="4"]').click();await expect(page.locator('.curriculum-unit')).toHaveCount(9);expect(await page.locator('.curriculum-unit [data-lab]').count()).toBeGreaterThan(10);await expect(page.locator('[data-unit="circuiti"]')).toContainText('circuiti RC');
+ await page.locator('[data-grade="5"]').click();await expect(page.locator('[data-unit="moderna"]')).toContainText('Fissione e fusione');await page.locator('[data-grade="3"]').click();await page.locator('[data-unit="gravitazione"] [data-theory-lab="orbite"]').click();await expect(page.getByRole('tab',{name:'03 · La teoria'})).toHaveAttribute('aria-selected','true');
+});
+test('Mappa per classe su schermo piccolo e fallback delle carrucole',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await page.goto('/?subject=physics');await page.locator('#curriculum-nav').click();await page.locator('[data-grade="1"]').click();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);await page.screenshot({path:'test-results/programma-mobile.png',fullPage:true});
+ await page.locator('[data-unit="statica"] [data-lab="paranco"]').click();await page.locator('.customization summary').click();await page.locator('#view-mode').selectOption('2d');await expect(page.locator('#scene')).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
+test('Il numero di tratti portanti rifiuta valori frazionari senza interrompere la scena',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('/?subject=physics');await page.locator('.card-open[data-lab="paranco"]').click();await page.locator('[data-number="segments"]').fill('2.5');await expect(page.locator('#out-segments')).toContainText('2');expect(await page.locator('[data-number="segments"]').evaluate(el=>el.validity.customError)).toBe(true);await page.locator('[data-number="segments"]').fill('4');expect(await page.locator('[data-number="segments"]').evaluate(el=>el.validity.customError)).toBe(false);await expect(page.locator('#out-segments')).toContainText('4');expect(errors).toEqual([]);
+});

@@ -1,0 +1,16 @@
+{
+  "name": "physiclab",
+  "version": "0.6.0",
+  "private": true,
+  "description": "ScienceLab: fisica, chimica, matematica, informatica e biologia per il liceo",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "build": "tsc -p tsconfig.json",
+    "test:ui": "node test-ui.cjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "typescript": "^5.9.3"
+  }
+}

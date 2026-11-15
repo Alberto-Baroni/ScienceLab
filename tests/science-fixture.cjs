@@ -1,0 +1,2 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),Physics=require('../src/physics.js');
+module.exports=()=>{const c={Physics,Science:Physics.Science,console};c.window=c;vm.createContext(c);for(const file of ['catalog','extensions','levers','pulleys','knowledge','learning-content','curriculum','data/elements','chemistry-data','science-catalog','physics-lessons','chemistry-lessons','school-paths'])vm.runInContext(fs.readFileSync(path.join(__dirname,'../src',file+'.js'),'utf8'),c);return c;};

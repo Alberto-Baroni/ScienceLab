@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d34"><meta name="description" content="Esplora fisica, chimica, matematica, informatica e biologia: laboratori, schemi, esempi svolti e quiz.">
+  <title>ScienceLab · Cinque materie per il liceo</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23102d34'/%3E%3Ctext x='13' y='46' font-size='44' fill='%23b8f07a'%3Eφ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="src/styles.css"><link rel="stylesheet" href="src/scientific.css"><link rel="stylesheet" href="src/expansion.css"><link rel="stylesheet" href="src/curriculum.css"><link rel="stylesheet" href="src/science.css"><link rel="stylesheet" href="src/study.css"><link rel="stylesheet" href="src/course.css"><link rel="stylesheet" href="src/karnaugh.css">
+  <link rel="stylesheet" href="src/oop-guide.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="PhysicLab, home"><span class="brand-mark">φ</span>Physic<span>Lab</span><i>β</i></a>
+    <div class="sidebar-caption">IL TUO SPAZIO PER SPERIMENTARE</div>
+    <nav aria-label="Navigazione principale">
+      <button class="nav-item active" data-home><span>▦</span> Tutti i laboratori <b id="total-labs">33</b></button>
+      <button class="nav-item" id="curriculum-nav"><span>▤</span> Programma 1ª–5ª</button><div class="nav-label">PERCORSI DI FISICA</div>
+      <button class="nav-item" data-category="0"><span>↗</span> Misure e vettori</button>
+      <button class="nav-item" data-category="1"><span>⌁</span> Cinematica</button>
+      <button class="nav-item" data-category="2"><span>⇆</span> Dinamica</button>
+      <button class="nav-item" data-category="3"><span>◎</span> Sistemi e corpi rigidi</button>
+      <button class="nav-item" data-category="4"><span>≋</span> Pressione e fluidi</button><div class="nav-label">IL TUO APPRENDIMENTO</div><button class="nav-item" id="games-nav"><span>▷</span> Minigiochi <b>11</b></button><button class="nav-item" id="library-nav"><span>▤</span> Teoria e formulari</button>
+      <button class="nav-item" id="progress-nav"><span>◷</span> I miei progressi <b id="progress-count">0</b></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-atom">✧</div><strong>La curiosità è il primo passo.</strong><p>Fai un’ipotesi, cambia un parametro.<br>Guarda cosa succede.</p><span class="local-badge"><i></i> In locale · senza account</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb">Il laboratorio <span>/</span> <strong id="breadcrumb">Esplora</strong></div><div class="top-actions"><span class="school-tag">LICEO · FISICA</span><button id="help" class="icon-button" aria-label="Come funziona">?</button><div class="avatar" aria-label="Profilo locale">Tu</div></div></header>
+    <main id="main"></main>
+    <footer>Prova. Osserva. Comprendi.<span>PhysicLab <span class="footer-dot">·</span> Un piccolo universo da esplorare</span></footer>
+  </div>
+  <dialog id="info-dialog"><button class="dialog-close icon-button" aria-label="Chiudi">×</button><span class="eyebrow">BENVENUTO NEL LABORATORIO</span><h2>Imparare facendo.</h2><p>Ogni laboratorio offre tre modi per imparare:</p><ol><li><strong>Esplora:</strong> modifica i parametri e osserva la simulazione.</li><li><strong>La sfida:</strong> prevedi il risultato e verifica la tua risposta.</li><li><strong>La teoria:</strong> scopri formule, ipotesi e collegamenti.</li></ol><p>Scegli Facile, Medio o Difficile per caricare uno dei 738 casi guidati delle cinque materie. Tutti i percorsi offrono laboratori con parametri, scene specifiche, teoria, esempi e quiz. In Copertura e fonti trovi il confronto con i testi adottati. Nei laboratori dedicati trovi anche la scheda Minigioco. La biblioteca Teoria e formulari raccoglie tutti gli argomenti. Nel pannello delle configurazioni puoi scegliere tema e vista, salvare esperimenti e importare o esportare parametri.</p><p>I progressi vengono salvati solo in questo browser. Le simulazioni sono modelli ideali: le ipotesi sono indicate in ogni laboratorio.</p><p class="source-note">Percorso ispirato agli argomenti del <a href="https://home.ba.infn.it/~fusco/prog_mat_2009_10.html" target="_blank" rel="noopener">programma di Fisica 1 dell’Università di Bari</a>, adattati al liceo.</p></dialog>
+  <script src="src/physics.js"></script><script src="src/catalog.js"></script><script src="src/extensions.js"></script><script src="src/levers.js"></script><script src="src/pulleys.js"></script><script src="src/knowledge.js"></script><script src="src/learning-content.js"></script><script src="src/curriculum.js"></script><script src="src/data/elements.js"></script><script src="src/chemistry-data.js"></script><script src="src/science-catalog.js"></script><script src="src/physics-lessons.js"></script><script src="src/chemistry-lessons.js"></script><script src="src/school-paths.js"></script><script src="src/science-view.js"></script><script src="src/science-panels.js"></script><script src="src/science-curiosities.js"></script><script src="src/extended-view.js"></script><script src="src/scene3d.js"></script><script src="src/study-data.js"></script><script src="src/study-practice.js"></script><script src="src/study.js"></script><script src="src/course-engine.js"></script><script src="src/course-math.js"></script><script src="src/course-computing.js"></script><script src="src/course-biology.js"></script><script src="src/course-physical.js"></script><script src="src/course-advanced.js"></script><script src="src/course-algorithms.js"></script><script src="src/course-frontiers.js"></script><script src="src/course-web.js"></script><script src="src/course-code.js"></script><script src="src/course-cpp.js"></script><script src="src/course-visuals.js"></script><script src="src/course-install.js"></script><script src="src/course-games.js"></script><script src="src/karnaugh.js"></script><script src="src/oop-guide.js"></script><script src="src/app.js"></script>
+</body>
+</html>

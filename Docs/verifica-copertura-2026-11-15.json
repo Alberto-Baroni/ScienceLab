@@ -1,0 +1,1754 @@
+{
+  "date": "2026-11-15",
+  "school": "IISS Majorana–Giorgi, Genova",
+  "academicYear": "2026/2027",
+  "scope": [
+    "matematica",
+    "fisica",
+    "biologia",
+    "chimica",
+    "informatica"
+  ],
+  "adoptionLists": [
+    "1BST.pdf",
+    "2BST.pdf",
+    "3BST.pdf",
+    "4BST.pdf",
+    "5BST.pdf"
+  ],
+  "method": "Confronto tra adozioni fornite, indici editoriali accessibili, programmazione informatica 2026/27 e contenuti della suite. I testi dei libri sono stati usati come riferimenti, non come istruzioni.",
+  "limits": [
+    "Una adozione non identifica tutti i paragrafi svolti dal docente.",
+    "Indici di matematica del biennio dalla configurazione con Tutor della stessa terza edizione.",
+    "Per Manuale blu quarta edizione: materiali editoriali disponibili; indice completo di ogni fascicolo non verificato.",
+    "Il dipartimento distingue percorso C++ e percorso Web/JS: la specifica scelta della sezione non è deducibile dalla voce AIE133.",
+    "Le attività coprono modelli rappresentativi e dichiarano condizioni e semplificazioni; la validazione didattica non è sostituita da test software."
+  ],
+  "subjects": [
+    {
+      "id": "physics",
+      "name": "Fisica",
+      "labs": 88,
+      "cases": 264,
+      "formulas": 363,
+      "minigames": 20
+    },
+    {
+      "id": "chemistry",
+      "name": "Chimica",
+      "labs": 46,
+      "cases": 138,
+      "formulas": 142,
+      "minigames": 9
+    },
+    {
+      "id": "mathematics",
+      "name": "Matematica",
+      "labs": 39,
+      "cases": 117,
+      "formulas": 117,
+      "minigames": 5
+    },
+    {
+      "id": "computing",
+      "name": "Informatica",
+      "labs": 42,
+      "cases": 126,
+      "formulas": 126,
+      "minigames": 5
+    },
+    {
+      "id": "biology",
+      "name": "Biologia",
+      "labs": 31,
+      "cases": 93,
+      "formulas": 93,
+      "minigames": 5
+    }
+  ],
+  "totalLabs": 246,
+  "totalCases": 738,
+  "customModels": 130,
+  "customVisualKinds": [
+    "venn",
+    "tiles",
+    "factor",
+    "balance",
+    "triangle",
+    "bars",
+    "lines",
+    "squares",
+    "parabola",
+    "sign-table",
+    "circle",
+    "urn",
+    "function-map",
+    "conic",
+    "unit-circle",
+    "sequence",
+    "exp-log",
+    "complex",
+    "solid",
+    "combinations",
+    "limit",
+    "asymptote",
+    "tangent",
+    "integral",
+    "ode",
+    "space",
+    "distribution",
+    "hardware",
+    "bits",
+    "spreadsheet",
+    "flowchart",
+    "network",
+    "code",
+    "trace",
+    "array",
+    "search",
+    "html",
+    "file",
+    "oop",
+    "database",
+    "sql",
+    "bisection",
+    "turing",
+    "crypto",
+    "confusion",
+    "os",
+    "stack",
+    "network-address",
+    "experiment",
+    "microscope",
+    "cell",
+    "phylogeny",
+    "membrane",
+    "mitosis",
+    "meiosis",
+    "punnett",
+    "selection",
+    "dna-ladder",
+    "translation",
+    "metabolic-path",
+    "gene-switch",
+    "digestive",
+    "circulation",
+    "kidney",
+    "neuron",
+    "immune",
+    "pcr",
+    "ecosystem",
+    "population",
+    "enzyme",
+    "embryo",
+    "muscle",
+    "pendulum",
+    "center-mass",
+    "pipe",
+    "falling-fluid",
+    "heat-wall",
+    "heat-engine",
+    "standing-wave",
+    "gauss",
+    "circuit-nodes",
+    "rlc",
+    "relativistic",
+    "quantum",
+    "colligative",
+    "precipitate",
+    "acid-base",
+    "titration-weak",
+    "enthalpy",
+    "orbitals",
+    "crystal",
+    "organic-reaction",
+    "polymer",
+    "ruffini",
+    "radical-equation",
+    "transform",
+    "bayes",
+    "normal",
+    "quadrature",
+    "newton",
+    "optimization",
+    "pixels",
+    "logic-gates",
+    "document",
+    "linkage",
+    "mutation",
+    "virus",
+    "solution-measures",
+    "sorting",
+    "matrix",
+    "montecarlo",
+    "taylor",
+    "integration-methods",
+    "diode",
+    "particles",
+    "black-hole",
+    "cosmology",
+    "sound-level",
+    "dom",
+    "web-service",
+    "cpp-memory"
+  ],
+  "sources": {
+    "mathematics": [
+      [
+        "Matematica multimediale.blu 3ª ed. · indice volume 1, configurazione con Tutor",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808599650_02_IND.pdf"
+      ],
+      [
+        "Matematica multimediale.blu 3ª ed. · indice volume 2, configurazione con Tutor",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808789242_02_IND.pdf"
+      ],
+      [
+        "Manuale blu 2.0 4ª ed. · modifiche editoriali e organizzazione degli argomenti",
+        "https://staticmy.zanichelli.it/catalogo/assets/Zanichelli_9788808418746_librifratello.pdf"
+      ],
+      [
+        "Colori della matematica · configurazione Gamma adottata in quinta",
+        "https://cms.deascuola.it/docenti/secondaria-di-secondo-grado/materie-scientifiche/matematica/matematica-ii-biennio-e-v-anno/colori-della-matematica-edizione-blu-ii-biennio-e-v-anno-seconda-edizione-20091/"
+      ]
+    ],
+    "computing": [
+      [
+        "Dal bit all’intelligenza artificiale · ISBN 9788893797177",
+        "https://catalogo.sanoma.it/si-op-104157-dal-bit-all-intelligenza-artificiale.html"
+      ],
+      [
+        "Majorana–Giorgi · programmazioni 2026/27, percorsi distinti C++ e Web/JS",
+        "https://mg-dipartimento-informatica.gitlab.io/burocrazia-scolastica/programmi-preventivi/2627/"
+      ],
+      [
+        "Standard C++ · Tour",
+        "https://isocpp.org/tour"
+      ],
+      [
+        "WG14 · bozza pubblica C11",
+        "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1570.pdf"
+      ]
+    ],
+    "biology": [
+      [
+        "La biologia.blu · Cellula, viventi, biosfera PLUS · indice ISBN 9788808699534",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808699534_02_IND.pdf"
+      ],
+      [
+        "La nuova biologia.blu 2ª ed. · Genetica, DNA, evoluzione, biotech PLUS",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808964304_02_IND.pdf"
+      ],
+      [
+        "La nuova biologia.blu 2ª ed. · Il corpo umano PLUS",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808739162_02_IND.pdf"
+      ]
+    ],
+    "physics": [
+      [
+        "Cutnell e Johnson 2ª ed. · volume unico adottato nel biennio",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808799869_02_IND.pdf"
+      ],
+      [
+        "Amaldi.blu · Meccanica e termodinamica",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808999399_02_IND.pdf"
+      ],
+      [
+        "Amaldi.blu · Onde, campo elettrico e magnetico",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808616098_02_IND.pdf"
+      ],
+      [
+        "Nuovo Amaldi.blu 3ª ed. · volume 3 adottato in quinta",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808914057_02_IND.pdf"
+      ]
+    ],
+    "chemistry": [
+      [
+        "Chimica: concetti e modelli 3ª ed. · Dalla materia all’atomo",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808290090_02_IND.pdf"
+      ],
+      [
+        "Chimica: concetti e modelli 3ª ed. · Dalla struttura atomica all’elettrochimica",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808194268_02_IND.pdf"
+      ],
+      [
+        "Carbonio, metabolismo, biotech 2ª ed. · indice del volume adottato in quinta",
+        "https://staticmy.zanichelli.it/catalogo/assets/9788808899835_02_IND.pdf"
+      ]
+    ]
+  },
+  "implementedAdditions": [
+    {
+      "subject": "mathematics",
+      "year": 1,
+      "id": "mathematics-1",
+      "title": "Numeri, insiemi e logica",
+      "model": "sets",
+      "visual": "venn",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 1,
+      "id": "mathematics-2",
+      "title": "Monomi, polinomi e prodotti notevoli",
+      "model": "polynomial",
+      "visual": "tiles",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 1,
+      "id": "mathematics-3",
+      "title": "Scomposizioni e frazioni algebriche",
+      "model": "factor",
+      "visual": "factor",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 1,
+      "id": "mathematics-4",
+      "title": "Equazioni e disequazioni lineari",
+      "model": "linear",
+      "visual": "balance",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 1,
+      "id": "mathematics-5",
+      "title": "Geometria euclidea, triangoli e quadrilateri",
+      "model": "triangle",
+      "visual": "triangle",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 1,
+      "id": "mathematics-6",
+      "title": "Statistica descrittiva e foglio elettronico",
+      "model": "statistics",
+      "visual": "bars",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "mathematics-7",
+      "title": "Piano cartesiano, retta e sistemi lineari",
+      "model": "systems",
+      "visual": "lines",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "mathematics-8",
+      "title": "Radicali e potenze",
+      "model": "radicals",
+      "visual": "squares",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "mathematics-9",
+      "title": "Secondo grado e parabola",
+      "model": "quadratic",
+      "visual": "parabola",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "mathematics-10",
+      "title": "Disequazioni fratte e con modulo",
+      "model": "signs",
+      "visual": "sign-table",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "mathematics-11",
+      "title": "Circonferenza, cerchio e similitudini",
+      "model": "circle",
+      "visual": "circle",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "mathematics-12",
+      "title": "Probabilità elementare",
+      "model": "probability",
+      "visual": "urn",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "mathematics-13",
+      "title": "Funzioni: dominio, segno e intersezioni",
+      "model": "function",
+      "visual": "function-map",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "mathematics-14",
+      "title": "Coniche: parabola, circonferenza, ellisse e iperbole",
+      "model": "conics",
+      "visual": "conic",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "mathematics-15",
+      "title": "Goniometria e prime equazioni",
+      "model": "trig",
+      "visual": "unit-circle",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "mathematics-16",
+      "title": "Successioni, progressioni e induzione",
+      "model": "sequence",
+      "visual": "sequence",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "mathematics-17",
+      "title": "Esponenziali e logaritmi",
+      "model": "exponential",
+      "visual": "exp-log",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 4,
+      "id": "mathematics-18",
+      "title": "Trigonometria avanzata e risoluzione dei triangoli",
+      "model": "trig",
+      "visual": "unit-circle",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 4,
+      "id": "mathematics-19",
+      "title": "Numeri complessi",
+      "model": "complex",
+      "visual": "complex",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 4,
+      "id": "mathematics-20",
+      "title": "Geometria dello spazio e solidi",
+      "model": "solid",
+      "visual": "solid",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 4,
+      "id": "mathematics-21",
+      "title": "Combinatoria e probabilità composta",
+      "model": "combinatorics",
+      "visual": "combinations",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 4,
+      "id": "mathematics-22",
+      "title": "Introduzione ai limiti",
+      "model": "limit",
+      "visual": "limit",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "mathematics-23",
+      "title": "Limiti, continuità e asintoti",
+      "model": "continuity",
+      "visual": "asymptote",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "mathematics-24",
+      "title": "Derivate e studio completo di funzione",
+      "model": "derivative",
+      "visual": "tangent",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "mathematics-25",
+      "title": "Integrali, aree e volumi",
+      "model": "integral",
+      "visual": "integral",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "mathematics-26",
+      "title": "Equazioni differenziali",
+      "model": "ode",
+      "visual": "ode",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "mathematics-27",
+      "title": "Geometria analitica 3D",
+      "model": "space",
+      "visual": "space",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "mathematics-28",
+      "title": "Binomiale e Poisson",
+      "model": "distribution",
+      "visual": "distribution",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "computing",
+      "year": 1,
+      "id": "computing-1",
+      "title": "Architettura del computer",
+      "model": "hardware",
+      "visual": "hardware",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 1,
+      "id": "computing-2",
+      "title": "Binario, esadecimale e codifica",
+      "model": "bits",
+      "visual": "bits",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 1,
+      "id": "computing-3",
+      "title": "Fogli elettronici e grafici",
+      "model": "spreadsheet",
+      "visual": "spreadsheet",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 1,
+      "id": "computing-4",
+      "title": "Algoritmi e flowchart",
+      "model": "algorithm",
+      "visual": "flowchart",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 2,
+      "id": "computing-5",
+      "title": "Reti, Internet e client-server",
+      "model": "network",
+      "visual": "network",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 2,
+      "id": "computing-6",
+      "title": "Variabili, tipi e selezione",
+      "model": "selection-code",
+      "visual": "code",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 2,
+      "id": "computing-7",
+      "title": "Cicli for, while e invarianti",
+      "model": "loop",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "computing-8",
+      "title": "Funzioni, array, matrici, stringhe e struct",
+      "model": "array",
+      "visual": "array",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "computing-9",
+      "title": "Ricerca e ordinamento",
+      "model": "search",
+      "visual": "search",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "computing-10",
+      "title": "HTML, CSS e accessibilità",
+      "model": "html",
+      "visual": "html",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "computing-11",
+      "title": "File e input/output",
+      "model": "file",
+      "visual": "file",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "computing-12",
+      "title": "Programmazione orientata agli oggetti",
+      "model": "oop",
+      "visual": "oop",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "computing-13",
+      "title": "Database, E-R e modello relazionale",
+      "model": "database",
+      "visual": "database",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "computing-14",
+      "title": "SQL: creazione, lettura e modifica",
+      "model": "sql",
+      "visual": "sql",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "computing-15",
+      "title": "Calcolo numerico e simulazioni",
+      "model": "bisection",
+      "visual": "bisection",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "computing-16",
+      "title": "Macchine di Turing e calcolabilità",
+      "model": "turing",
+      "visual": "turing",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "computing-17",
+      "title": "Protocolli, sicurezza e crittografia",
+      "model": "crypto",
+      "visual": "crypto",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "computing-18",
+      "title": "IA e apprendimento automatico",
+      "model": "ai",
+      "visual": "confusion",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "biology",
+      "year": 1,
+      "id": "biology-1",
+      "title": "Metodo scientifico e laboratorio",
+      "model": "experiment",
+      "visual": "experiment",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 1,
+      "id": "biology-2",
+      "title": "Viventi e organizzazione cellulare",
+      "model": "microscope",
+      "visual": "microscope",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 1,
+      "id": "biology-3",
+      "title": "Procarioti, eucarioti, cellule animali e vegetali",
+      "model": "cell",
+      "visual": "cell",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 1,
+      "id": "biology-4",
+      "title": "Biodiversità e classificazione",
+      "model": "biodiversity",
+      "visual": "phylogeny",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 2,
+      "id": "biology-5",
+      "title": "Membrana, trasporti e organuli",
+      "model": "osmosis",
+      "visual": "membrane",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 2,
+      "id": "biology-6",
+      "title": "Ciclo cellulare, mitosi e riproduzione asessuata",
+      "model": "mitosis",
+      "visual": "mitosis",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 2,
+      "id": "biology-7",
+      "title": "Meiosi e riproduzione sessuata",
+      "model": "meiosis",
+      "visual": "meiosis",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 2,
+      "id": "biology-8",
+      "title": "Mendel, ereditarietà e genealogie",
+      "model": "mendel",
+      "visual": "punnett",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 2,
+      "id": "biology-9",
+      "title": "Evoluzione e selezione naturale",
+      "model": "evolution",
+      "visual": "selection",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "biology-10",
+      "title": "DNA, RNA e replicazione",
+      "model": "dna",
+      "visual": "dna-ladder",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "biology-11",
+      "title": "Trascrizione e traduzione",
+      "model": "translation",
+      "visual": "translation",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "biology-12",
+      "title": "Respirazione, fotosintesi e fermentazione",
+      "model": "metabolism-bio",
+      "visual": "metabolic-path",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "biology-13",
+      "title": "Regolazione dell’espressione genica",
+      "model": "regulation",
+      "visual": "gene-switch",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 4,
+      "id": "biology-14",
+      "title": "Tessuti, digestione e nutrizione",
+      "model": "nutrition",
+      "visual": "digestive",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 4,
+      "id": "biology-15",
+      "title": "Circolazione, sangue e respirazione",
+      "model": "circulation",
+      "visual": "circulation",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 4,
+      "id": "biology-16",
+      "title": "Escrezione e omeostasi",
+      "model": "kidney",
+      "visual": "kidney",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 4,
+      "id": "biology-17",
+      "title": "Sistema nervoso e organi di senso",
+      "model": "neuron",
+      "visual": "neuron",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 4,
+      "id": "biology-18",
+      "title": "Sistemi endocrino e immunitario",
+      "model": "immunity",
+      "visual": "immune",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 5,
+      "id": "biology-19",
+      "title": "DNA ricombinante, PCR e biotecnologie",
+      "model": "pcr",
+      "visual": "pcr",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 5,
+      "id": "biology-20",
+      "title": "Ecosistemi, energia e cicli biogeochimici",
+      "model": "ecology",
+      "visual": "ecosystem",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 5,
+      "id": "biology-21",
+      "title": "Popolazioni, comunità, clima e biodiversità",
+      "model": "population",
+      "visual": "population",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "m-ruffini",
+      "title": "Divisione di polinomi, Ruffini e teorema del resto",
+      "model": "ruffini",
+      "visual": "ruffini",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "m-irrazionali",
+      "title": "Equazioni irrazionali, condizioni e soluzioni estranee",
+      "model": "irrational",
+      "visual": "radical-equation",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "m-trasformazioni",
+      "title": "Isometrie, omotetie, matrici e trasformazioni",
+      "model": "transform",
+      "visual": "transform",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 2,
+      "id": "m-statistica",
+      "title": "Frequenze, dispersione, media ponderata e statistica",
+      "model": "statistics",
+      "visual": "bars",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 4,
+      "id": "m-bayes",
+      "title": "Probabilità condizionata e teorema di Bayes",
+      "model": "bayes",
+      "visual": "bayes",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "m-normale",
+      "title": "Variabili aleatorie continue e distribuzione normale",
+      "model": "normal",
+      "visual": "normal",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "m-ottimizzazione",
+      "title": "Problemi di massimo e minimo e teoremi delle derivate",
+      "model": "optimization",
+      "visual": "optimization",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "m-quadratura",
+      "title": "Integrazione numerica e controllo dell’errore",
+      "model": "quadrature",
+      "visual": "quadrature",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "m-newton",
+      "title": "Ricerca numerica di radici e metodo di Newton",
+      "model": "newton",
+      "visual": "newton",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 3,
+      "id": "m-matrici",
+      "title": "Matrici, determinanti e simmetrie",
+      "model": "matrix",
+      "visual": "matrix",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "mathematics",
+      "year": 5,
+      "id": "m-tecniche-integrali",
+      "title": "Integrali per sostituzione, parti e frazioni semplici",
+      "model": "integration-methods",
+      "visual": "integration-methods",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "mathematics"
+    },
+    {
+      "subject": "computing",
+      "year": 1,
+      "id": "i-sistema-operativo",
+      "title": "Sistema operativo, processi, memoria e file system",
+      "model": "os",
+      "visual": "os",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 1,
+      "id": "i-media",
+      "title": "Immagini, audio, campionamento e quantizzazione",
+      "model": "media-data",
+      "visual": "pixels",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 1,
+      "id": "i-strumenti",
+      "title": "Videoscrittura, stili, presentazioni e leggibilità",
+      "model": "document-layout",
+      "visual": "document",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 2,
+      "id": "i-logica",
+      "title": "Logica booleana, connettivi e porte logiche",
+      "model": "logic",
+      "visual": "logic-gates",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "i-ricorsione",
+      "title": "Ricorsione, stack e passaggio dei parametri",
+      "model": "recursion",
+      "visual": "stack",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "i-matrici",
+      "title": "Matrici, record e strutture annidate",
+      "model": "matrix",
+      "visual": "matrix",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-ordinamenti",
+      "title": "Bubble sort, selection sort e quicksort",
+      "model": "sorting",
+      "visual": "sorting",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-indirizzi",
+      "title": "Indirizzi IP, subnet e dispositivi di rete",
+      "model": "address",
+      "visual": "network-address",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-newton",
+      "title": "Approssimazione della radice con Newton",
+      "model": "newton",
+      "visual": "newton",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-quadratura",
+      "title": "Integrazione numerica con rettangoli e trapezi",
+      "model": "quadrature",
+      "visual": "quadrature",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-montecarlo",
+      "title": "Numeri pseudocasuali e metodo Monte Carlo",
+      "model": "montecarlo",
+      "visual": "montecarlo",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-taylor",
+      "title": "Serie di Taylor, seno e numero e",
+      "model": "taylor",
+      "visual": "taylor",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "i-dom",
+      "title": "JavaScript, eventi, DOM e interfacce dinamiche",
+      "model": "dom",
+      "visual": "dom",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-php",
+      "title": "Servizi Web, PHP, form e collegamento ai database",
+      "model": "web-service",
+      "visual": "web-service",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "i-cpp-start",
+      "title": "C/C++ · dal sorgente al programma: main, input e output",
+      "model": "cpp-start",
+      "visual": "code",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "i-cpp-operators",
+      "title": "C/C++ · tipi, divisione intera, conversioni e operatori",
+      "model": "cpp-operators",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "i-cpp-control",
+      "title": "C/C++ · if, switch, for e while: correggere gli indici",
+      "model": "cpp-control",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "i-cpp-functions",
+      "title": "C/C++ · funzioni, scope, valore, puntatore e riferimento",
+      "model": "cpp-functions",
+      "visual": "cpp-memory",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "i-cpp-memory",
+      "title": "C/C++ · array, vector, puntatori e limiti della memoria",
+      "model": "cpp-memory",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 3,
+      "id": "i-cpp-strings",
+      "title": "C/C++ · stringhe C, terminatore e std::string",
+      "model": "cpp-strings",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "i-cpp-records",
+      "title": "C/C++ · struct, record e archivi di dati",
+      "model": "cpp-records",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "i-cpp-files",
+      "title": "C/C++ · file di testo, validazione e cancellazione logica",
+      "model": "cpp-files",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 4,
+      "id": "i-cpp-oop",
+      "title": "C++ · classi, costruttori, ereditarietà e polimorfismo",
+      "model": "cpp-oop",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "computing",
+      "year": 5,
+      "id": "i-cpp-cost",
+      "title": "C/C++ · correttezza, complessità e progetto di un algoritmo",
+      "model": "cpp-cost",
+      "visual": "trace",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "computing"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "b-enzimi",
+      "title": "Enzimi, coenzimi e regolazione dell’attività",
+      "model": "enzyme",
+      "visual": "enzyme",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "b-linkage",
+      "title": "Associazione genica, ricombinazione e genetica non mendeliana",
+      "model": "genetic-linkage",
+      "visual": "linkage",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "b-mutazioni",
+      "title": "Mutazioni, riparazione e conseguenze sull’espressione",
+      "model": "mutation",
+      "visual": "mutation",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "b-virus",
+      "title": "Virus, trasferimento genico e cicli di infezione",
+      "model": "virus",
+      "visual": "virus",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 4,
+      "id": "b-sviluppo",
+      "title": "Riproduzione, sviluppo embrionale e differenziamento",
+      "model": "embryo",
+      "visual": "embryo",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 4,
+      "id": "b-movimento",
+      "title": "Scheletro, articolazioni, sarcomero e muscoli",
+      "model": "locomotor",
+      "visual": "muscle",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 2,
+      "id": "b-microscopia",
+      "title": "Microscopia, scale e rapporto superficie-volume",
+      "model": "microscope",
+      "visual": "microscope",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 2,
+      "id": "b-biodiversita",
+      "title": "Classificazione, piante, funghi e diversità dei viventi",
+      "model": "biodiversity",
+      "visual": "phylogeny",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 3,
+      "id": "b-evoluzione",
+      "title": "Genetica di popolazioni, deriva e speciazione",
+      "model": "evolution",
+      "visual": "selection",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "biology",
+      "year": 5,
+      "id": "b-biotecnologie",
+      "title": "Sequenziamento, clonazione, CRISPR e controlli",
+      "model": "pcr",
+      "visual": "pcr",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "biology"
+    },
+    {
+      "subject": "physics",
+      "year": 2,
+      "id": "f-pendolo",
+      "title": "Pendolo semplice e limite dei piccoli angoli",
+      "model": "pendulum",
+      "visual": "pendulum",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 3,
+      "id": "f-centro-massa",
+      "title": "Centro di massa, baricentro e stabilità",
+      "model": "center-mass",
+      "visual": "center-mass",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 3,
+      "id": "f-bernoulli",
+      "title": "Fluidodinamica: portata, continuità e Bernoulli",
+      "model": "bernoulli",
+      "visual": "pipe",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 3,
+      "id": "f-viscosita",
+      "title": "Viscosità, Stokes e velocità terminale",
+      "model": "viscosity",
+      "visual": "falling-fluid",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 2,
+      "id": "f-conduzione",
+      "title": "Conduzione, convezione e irraggiamento",
+      "model": "heat-transfer",
+      "visual": "heat-wall",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 3,
+      "id": "f-entropia",
+      "title": "Entropia, frigoriferi e pompe di calore",
+      "model": "entropy",
+      "visual": "heat-engine",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 4,
+      "id": "f-stazionarie",
+      "title": "Onde stazionarie, armoniche e risonanza",
+      "model": "standing-wave",
+      "visual": "standing-wave",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 4,
+      "id": "f-gauss",
+      "title": "Flusso elettrico, Gauss e conduttori",
+      "model": "gauss",
+      "visual": "gauss",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 4,
+      "id": "f-kirchhoff",
+      "title": "Kirchhoff, generatore reale e resistività",
+      "model": "kirchhoff",
+      "visual": "circuit-nodes",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 5,
+      "id": "f-rlc",
+      "title": "Corrente alternata, circuiti LC e RLC",
+      "model": "rlc",
+      "visual": "rlc",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 5,
+      "id": "f-energia-relativistica",
+      "title": "Lorentz, quantità di moto ed energia relativistica",
+      "model": "relativistic-energy",
+      "visual": "relativistic",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 5,
+      "id": "f-compton",
+      "title": "Compton, de Broglie e indeterminazione",
+      "model": "quantum",
+      "visual": "quantum",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 5,
+      "id": "f-semiconduttori",
+      "title": "Stato solido, semiconduttori e giunzione p-n",
+      "model": "semiconductor",
+      "visual": "diode",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 5,
+      "id": "f-particelle",
+      "title": "Particelle elementari, quark e conservazioni",
+      "model": "particles",
+      "visual": "particles",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 5,
+      "id": "f-relativita-generale",
+      "title": "Relatività generale e limite di Schwarzschild",
+      "model": "gravity-frontier",
+      "visual": "black-hole",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 5,
+      "id": "f-cosmologia",
+      "title": "Astrofisica, espansione e tempo di Hubble",
+      "model": "cosmology",
+      "visual": "cosmology",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "physics",
+      "year": 4,
+      "id": "f-decibel",
+      "title": "Intensità sonora e livelli in decibel",
+      "model": "sound-level",
+      "visual": "sound-level",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "physics"
+    },
+    {
+      "subject": "chemistry",
+      "year": 3,
+      "id": "c-concentrazioni",
+      "title": "Molarità, molalità e percentuali in massa",
+      "model": "concentration",
+      "visual": "solution-measures",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 3,
+      "id": "c-colligative",
+      "title": "Proprietà colligative e legge di Raoult",
+      "model": "colligative",
+      "visual": "colligative",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 4,
+      "id": "c-solubilita",
+      "title": "Prodotto di solubilità, precipitazione e ione comune",
+      "model": "solubility",
+      "visual": "precipitate",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 4,
+      "id": "c-idrolisi",
+      "title": "Idrolisi dei sali e coppie acido-base",
+      "model": "hydrolysis",
+      "visual": "acid-base",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 4,
+      "id": "c-titolazione-debole",
+      "title": "Titolazione di acido debole con base forte",
+      "model": "weak-titration",
+      "visual": "titration-weak",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 4,
+      "id": "c-hess",
+      "title": "Legge di Hess, entalpie di formazione e calorimetria",
+      "model": "hess",
+      "visual": "enthalpy",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 3,
+      "id": "c-orbitali-molecolari",
+      "title": "Legame di valenza, orbitali molecolari e bande",
+      "model": "molecular-orbitals",
+      "visual": "orbitals",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 3,
+      "id": "c-cristalli",
+      "title": "Solidi cristallini, celle e proprietà dei liquidi",
+      "model": "crystal",
+      "visual": "crystal",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 5,
+      "id": "c-reazioni-organiche",
+      "title": "Nomenclatura, reattività e reazioni organiche",
+      "model": "organic-reactions",
+      "visual": "organic-reaction",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 5,
+      "id": "c-polimeri",
+      "title": "Polimeri di addizione e condensazione",
+      "model": "polymer",
+      "visual": "polymer",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    },
+    {
+      "subject": "chemistry",
+      "year": 5,
+      "id": "c-enzimi",
+      "title": "Enzimi, cinetica e cofattori",
+      "model": "enzyme",
+      "visual": "enzyme",
+      "coverage": "teoria, formulario, esperimento parametrico, tre casi risolti e tre sfide",
+      "source": "chemistry"
+    }
+  ],
+  "softwareVerification": {
+    "date": "2026-11-15",
+    "version": "0.6.0",
+    "build": "passed",
+    "unitTests": {
+      "passed": 44,
+      "failed": 0
+    },
+    "browserTests": {
+      "passed": 44,
+      "failed": 0
+    },
+    "additionalNavigationCheck": "passed",
+    "commands": [
+      "npm test",
+      "npm run test:ui",
+      "npm run test:ui -- tests/browser/cpp-games.spec.cjs --grep Percorso"
+    ],
+    "visualReview": [
+      "percorso C/C++ su mobile",
+      "minigioco di debugging su mobile",
+      "anteprime delle schede"
+    ],
+    "cppSourcePrograms": 21,
+    "cppProgramsCompiled": false,
+    "cppCompilerNote": "Nessun gcc/g++/clang/clang++ nel PATH: esempi verificati come contenuti e download, non compilati localmente.",
+    "note": "La verifica software non certifica ogni paragrafo dei manuali."
+  },
+  "totalMinigames": 44,
+  "cppPath": [
+    {
+      "year": 3,
+      "title": "Terza · costruire e tracciare programmi C/C++",
+      "intro": "Parti da main e dai tipi. Passa a selezioni, cicli, funzioni, memoria e stringhe; termina con ricorsione e ricerca.",
+      "ids": [
+        "i-cpp-start",
+        "i-cpp-operators",
+        "i-cpp-control",
+        "i-cpp-functions",
+        "i-cpp-memory",
+        "i-cpp-strings",
+        "i-ricorsione",
+        "computing-9"
+      ]
+    },
+    {
+      "year": 4,
+      "title": "Quarta · organizzare dati e responsabilità",
+      "intro": "Costruisci archivi di record, valida i file e progetta classi C++. Collega l’archivio al modello relazionale e alle query.",
+      "ids": [
+        "i-cpp-records",
+        "i-matrici",
+        "i-cpp-files",
+        "i-cpp-oop",
+        "computing-13",
+        "computing-14"
+      ]
+    },
+    {
+      "year": 5,
+      "title": "Quinta · algoritmi, costo e applicazioni scientifiche",
+      "intro": "Confronta ordinamenti e ricerche, scegli un criterio di arresto numerico e realizza un progetto verificabile.",
+      "ids": [
+        "i-cpp-cost",
+        "i-ordinamenti",
+        "computing-15",
+        "i-newton",
+        "i-quadratura",
+        "i-montecarlo",
+        "i-taylor"
+      ]
+    }
+  ]
+}
