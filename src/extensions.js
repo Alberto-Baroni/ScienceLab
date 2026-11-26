@@ -22,6 +22,7 @@ const records=[
 ];
 for(const [id,cat,title,desc,icon,tag,controls,formula,assumption]of records)L.push({id,cat,title,desc,icon,tag,controls,formula,assumption,extended:true,time:12,level:'3 livelli',color:cat===4?'blue':id==='razzo'?'orange':'teal',theory:'',question:p=>window.ScenarioBank.question(id,p,'facile')});
 const projectile=L.find(l=>l.id==='proiettile');projectile.controls.find(c=>c[0]==='angle')[2]=0;projectile.controls.push(c('h','Quota iniziale',0,20,.1,0,'m'));projectile.assumption='Punto materiale, quota iniziale modificabile, gravità uniforme e nessuna resistenza. Le formule T = 2v₀ sin θ/g e R = v₀² sin(2θ)/g valgono solo a pari quota; il modello risolve la legge verticale anche con h₀ diverso da zero.';
+projectile.formula='x = v₀ cos θ · t | y = h₀ + v₀ sin θ · t − ½gt²';
 const f=n=>Number(n).toLocaleString('it-IT',{maximumFractionDigits:2});
 const Q=(text,answer,unit,hint,explain)=>({text,answer,unit,hint,explain:explain||`${hint} Risultato: ${f(answer)} ${unit}.`,tolerance:Math.max(.06,Math.abs(answer)*.001)});
 function question(id,p,level){const k=['facile','medio','difficile'].indexOf(level),s=L.find(l=>l.id===id).extended?P.experiment(id,p,0):null;

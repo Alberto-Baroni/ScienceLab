@@ -1,0 +1,1230 @@
+{
+  "date": "2026-11-26",
+  "status": "superato",
+  "applicationChecks": {
+    "unitTestsPassed": 64,
+    "browserRegressionTestsPassed": 25,
+    "editorBrowserTestsPassed": 5,
+    "editorResetAndDraftPersistence": "verificati"
+  },
+  "installation": {
+    "native": {
+      "package": "llvm-mingw-20261117-ucrt-x86_64",
+      "compiler": "clang version 23.1.6 (https://github.com/llvm/llvm-project.git 5b10d2d74929eae78912771222c9855af97496f4)",
+      "sha256": "4d002e330a0f703625aa5ccbc37e96f8f824413e163bfc7336774aabd2c3a412"
+    },
+    "webAssembly": {
+      "package": "wasi-sdk-34.0-x86_64-windows",
+      "sha256": "cccb5c323a9b34f0349a9b09e8804a0a7632c68c3310f4b5f437ed57d7e71d8f"
+    },
+    "scope": "Pacchetti portabili nella cartella .tools del progetto, senza modificare il PATH di Windows.",
+    "command": "npm run setup:compilers"
+  },
+  "nativeVerification": {
+    "standalonePrograms": 22,
+    "fragments": 20,
+    "compiled": 42,
+    "units": 42,
+    "executions": 107,
+    "passed": 107,
+    "failures": 0,
+    "standards": [
+      "C11",
+      "C++17"
+    ],
+    "flags": [
+      "-Wall",
+      "-Wextra",
+      "-pedantic",
+      "-Werror",
+      "-fsanitize=undefined",
+      "-fno-sanitize-recover=all"
+    ],
+    "command": "npm run test:cpp",
+    "details": ".tmp/cpp-verification/cpp-verification.json",
+    "outputs": [
+      {
+        "id": "c-cpp-control",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "somma inclusiva fino a 5",
+            "passed": true,
+            "output": "15\r\n",
+            "expected": [
+              15
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "c-cpp-files",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "cancellazione logica e somma",
+            "passed": true,
+            "output": "80.00\r\n",
+            "expected": [
+              80
+            ],
+            "status": 0
+          },
+          {
+            "name": "archivio vuoto",
+            "passed": true,
+            "output": "0.00\r\n",
+            "expected": [
+              0
+            ],
+            "status": 0
+          },
+          {
+            "name": "file mancante",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "testo",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "incompleto",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "righeSpezzate",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "extra",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "nonFinito",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "rigaVuota",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "separatoreAssente",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "idFuoriIntervallo",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "overflowSomma",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "c-cpp-functions",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "copia e modifica del chiamante",
+            "passed": true,
+            "output": "5\r\n8\r\n",
+            "expected": [
+              5,
+              8
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "c-cpp-memory",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "elemento all’indice 2",
+            "passed": true,
+            "output": "5\r\n",
+            "expected": [
+              5
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "c-cpp-operators",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "divisione e resto",
+            "passed": true,
+            "output": "2 1 2.333333\r\n",
+            "expected": [
+              2,
+              1,
+              2.3333333333333335
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "c-cpp-records",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "record sopra soglia",
+            "passed": true,
+            "output": "1\r\n3\r\n",
+            "expected": "1\n3",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "c-cpp-start",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "7 e 3",
+            "passed": true,
+            "output": "10 21\r\n",
+            "expected": [
+              10,
+              21
+            ],
+            "status": 0
+          },
+          {
+            "name": "zero",
+            "passed": true,
+            "output": "1 0\r\n",
+            "expected": [
+              1,
+              0
+            ],
+            "status": 0
+          },
+          {
+            "name": "massimi del modello",
+            "passed": true,
+            "output": "42 360\r\n",
+            "expected": [
+              42,
+              360
+            ],
+            "status": 0
+          },
+          {
+            "name": "testo non numerico",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "secondo intero mancante",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "input assente",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "c-cpp-strings",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "CASA",
+            "passed": true,
+            "output": "4\r\n",
+            "expected": "4",
+            "status": 0
+          },
+          {
+            "name": "SCIENZA",
+            "passed": true,
+            "output": "7\r\n",
+            "expected": "7",
+            "status": 0
+          },
+          {
+            "name": "ALGORITMO",
+            "passed": true,
+            "output": "9\r\n",
+            "expected": "9",
+            "status": 0
+          },
+          {
+            "name": "riga vuota",
+            "passed": true,
+            "output": "0\r\n",
+            "expected": "0",
+            "status": 0
+          },
+          {
+            "name": "nessun newline finale",
+            "passed": true,
+            "output": "4\r\n",
+            "expected": "4",
+            "status": 0
+          },
+          {
+            "name": "31 caratteri",
+            "passed": true,
+            "output": "31\r\n",
+            "expected": "31",
+            "status": 0
+          },
+          {
+            "name": "31 caratteri senza newline",
+            "passed": true,
+            "output": "31\r\n",
+            "expected": "31",
+            "status": 0
+          },
+          {
+            "name": "buffer insufficiente",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "input assente",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-control",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "somma inclusiva fino a 5",
+            "passed": true,
+            "output": "15\r\n",
+            "expected": [
+              15
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-cost",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "indice nel vettore ordinato",
+            "passed": true,
+            "output": "2\r\n",
+            "expected": [
+              2
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-files",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "cancellazione logica e somma",
+            "passed": true,
+            "output": "80\r\n",
+            "expected": [
+              80
+            ],
+            "status": 0
+          },
+          {
+            "name": "archivio vuoto",
+            "passed": true,
+            "output": "0\r\n",
+            "expected": [
+              0
+            ],
+            "status": 0
+          },
+          {
+            "name": "file mancante",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "testo",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "incompleto",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "righeSpezzate",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "extra",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "nonFinito",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "rigaVuota",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "separatoreAssente",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "idFuoriIntervallo",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "overflowSomma",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-functions",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "copia e modifica del chiamante",
+            "passed": true,
+            "output": "5\r\n8\r\n",
+            "expected": [
+              5,
+              8
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-memory",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "elemento all’indice 2",
+            "passed": true,
+            "output": "5\r\n",
+            "expected": [
+              5
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-oop",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "dispatch virtuale",
+            "passed": true,
+            "output": "16\r\n",
+            "expected": [
+              16
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-operators",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "divisione e resto",
+            "passed": true,
+            "output": "2 1 2.33333\r\n",
+            "expected": [
+              2,
+              1,
+              2.3333333333333335
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-records",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "record sopra soglia",
+            "passed": true,
+            "output": "1\r\n3\r\n",
+            "expected": "1\n3",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-start",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "7 e 3",
+            "passed": true,
+            "output": "10 21\r\n",
+            "expected": [
+              10,
+              21
+            ],
+            "status": 0
+          },
+          {
+            "name": "zero",
+            "passed": true,
+            "output": "1 0\r\n",
+            "expected": [
+              1,
+              0
+            ],
+            "status": 0
+          },
+          {
+            "name": "massimi del modello",
+            "passed": true,
+            "output": "42 360\r\n",
+            "expected": [
+              42,
+              360
+            ],
+            "status": 0
+          },
+          {
+            "name": "testo non numerico",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "secondo intero mancante",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          },
+          {
+            "name": "input assente",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "cpp-cpp-strings",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "CASA",
+            "passed": true,
+            "output": "4\r\n",
+            "expected": "4",
+            "status": 0
+          },
+          {
+            "name": "SCIENZA",
+            "passed": true,
+            "output": "7\r\n",
+            "expected": "7",
+            "status": 0
+          },
+          {
+            "name": "ALGORITMO",
+            "passed": true,
+            "output": "9\r\n",
+            "expected": "9",
+            "status": 0
+          },
+          {
+            "name": "riga vuota",
+            "passed": true,
+            "output": "0\r\n",
+            "expected": "0",
+            "status": 0
+          },
+          {
+            "name": "nessun newline finale",
+            "passed": true,
+            "output": "4\r\n",
+            "expected": "4",
+            "status": 0
+          },
+          {
+            "name": "31 caratteri",
+            "passed": true,
+            "output": "31\r\n",
+            "expected": "31",
+            "status": 0
+          },
+          {
+            "name": "31 caratteri senza newline",
+            "passed": true,
+            "output": "31\r\n",
+            "expected": "31",
+            "status": 0
+          },
+          {
+            "name": "stringa dinamica lunga",
+            "passed": true,
+            "output": "100\r\n",
+            "expected": "100",
+            "status": 0
+          },
+          {
+            "name": "input assente",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "cpp-montecarlo",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "seme 7, 1000 campioni",
+            "passed": true,
+            "output": "3.236\r\n",
+            "expected": [
+              3.236
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-oop-minecraft",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "output spiegato nella guida",
+            "passed": true,
+            "output": "Bau\r\nMiao\r\nVita di Alex: 14\r\nDiamanti di Alex: 3\r\nBlocco rotto\r\nVisita: Bau\r\nGiocatori nella squadra: 1\r\nAlex esiste ancora: 14\r\n",
+            "expected": "Bau\nMiao\nVita di Alex: 14\nDiamanti di Alex: 3\nBlocco rotto\nVisita: Bau\nGiocatori nella squadra: 1\nAlex esiste ancora: 14",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-oop",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "conto ordinario e risparmio",
+            "passed": true,
+            "output": "100.00\r\n105.00\r\n",
+            "expected": "100.00\n105.00",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "cpp-taylor",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "seno, errore ed e",
+            "passed": true,
+            "output": "0.841468 2.73084e-06 2.70833\r\n",
+            "expected": [
+              0.841468253968254,
+              0.0000027308396425285153,
+              2.708333333333333
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-selection-code",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "soglia inclusa",
+            "passed": true,
+            "output": "90",
+            "expected": [
+              90
+            ],
+            "status": 0
+          },
+          {
+            "name": "sotto soglia",
+            "passed": true,
+            "output": "99",
+            "expected": [
+              99
+            ],
+            "status": 0
+          },
+          {
+            "name": "oltre soglia",
+            "passed": true,
+            "output": "90.9",
+            "expected": [
+              90.9
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-loop",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "somma vuota",
+            "passed": true,
+            "output": "0",
+            "expected": [
+              0
+            ],
+            "status": 0
+          },
+          {
+            "name": "primo addendo",
+            "passed": true,
+            "output": "1",
+            "expected": [
+              1
+            ],
+            "status": 0
+          },
+          {
+            "name": "cinque addendi",
+            "passed": true,
+            "output": "15",
+            "expected": [
+              15
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-recursion",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "caso base",
+            "passed": true,
+            "output": "1",
+            "expected": [
+              1
+            ],
+            "status": 0
+          },
+          {
+            "name": "5!",
+            "passed": true,
+            "output": "120",
+            "expected": [
+              120
+            ],
+            "status": 0
+          },
+          {
+            "name": "8!",
+            "passed": true,
+            "output": "40320",
+            "expected": [
+              40320
+            ],
+            "status": 0
+          },
+          {
+            "name": "argomento negativo",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "snippet-array",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "media e vettore vuoto",
+            "passed": true,
+            "output": "4\r\nNessun dato",
+            "expected": "4\nNessun dato",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-matrix",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "simmetrica",
+            "passed": true,
+            "output": "9 1",
+            "expected": [
+              9,
+              1
+            ],
+            "status": 0
+          },
+          {
+            "name": "asimmetrica",
+            "passed": true,
+            "output": "9 0",
+            "expected": [
+              9,
+              0
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-search",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "presente",
+            "passed": true,
+            "output": "4",
+            "expected": [
+              4
+            ],
+            "status": 0
+          },
+          {
+            "name": "assente",
+            "passed": true,
+            "output": "-1",
+            "expected": [
+              -1
+            ],
+            "status": 0
+          },
+          {
+            "name": "vuoto",
+            "passed": true,
+            "output": "-1",
+            "expected": [
+              -1
+            ],
+            "status": 0
+          },
+          {
+            "name": "un elemento",
+            "passed": true,
+            "output": "0",
+            "expected": [
+              0
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-sorting",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "disordinato",
+            "passed": true,
+            "output": "2 6 9 15 20 ",
+            "expected": [
+              2,
+              6,
+              9,
+              15,
+              20
+            ],
+            "status": 0
+          },
+          {
+            "name": "vuoto",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 0
+          },
+          {
+            "name": "duplicati e negativi",
+            "passed": true,
+            "output": "-1 -1 0 2 2 ",
+            "expected": [
+              -1,
+              -1,
+              0,
+              2,
+              2
+            ],
+            "status": 0
+          },
+          {
+            "name": "ordinato",
+            "passed": true,
+            "output": "1 2 3 ",
+            "expected": [
+              1,
+              2,
+              3
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-file",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "lettura e segnalazione righe invalide",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 0
+          },
+          {
+            "name": "apertura fallita",
+            "passed": true,
+            "output": "",
+            "expected": "",
+            "status": 1
+          }
+        ]
+      },
+      {
+        "id": "snippet-bisection",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "radice di 2",
+            "passed": true,
+            "output": "1.41421356192",
+            "expected": [
+              1.4142135623730951
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-newton",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "tre iterazioni",
+            "passed": true,
+            "output": "1.41421568627",
+            "expected": [
+              1.4142156862745097
+            ],
+            "status": 0
+          },
+          {
+            "name": "radice esatta",
+            "passed": true,
+            "output": "2",
+            "expected": [
+              2
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "snippet-quadrature",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "trapezi con due intervalli",
+            "passed": true,
+            "output": "3",
+            "expected": [
+              3
+            ],
+            "status": 0
+          },
+          {
+            "name": "trapezi con sei intervalli",
+            "passed": true,
+            "output": "9.125",
+            "expected": [
+              9.125
+            ],
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-classe",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "Auu!\r\n",
+            "expected": "Auu!",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-oggetto",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "Auu!\r\n",
+            "expected": "Auu!",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-incapsulamento",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "20 14 0",
+            "expected": "20 14 0",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-astrazione",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "Blocco rotto\r\n",
+            "expected": "Blocco rotto",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-ereditarieta",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "Bau",
+            "expected": "Bau",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-polimorfismo",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "Bau\r\nMiao\r\n",
+            "expected": "Bau\nMiao",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-associazione",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "Visita: Bau\r\n",
+            "expected": "Visita: Bau",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-aggregazione",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "20",
+            "expected": "20",
+            "status": 0
+          }
+        ]
+      },
+      {
+        "id": "oop-card-composizione",
+        "compiled": true,
+        "cases": [
+          {
+            "name": "comportamento della scheda",
+            "passed": true,
+            "output": "ok",
+            "expected": "ok",
+            "status": 0
+          }
+        ]
+      }
+    ]
+  },
+  "corrections": [
+    "File C: lettura e validazione per riga; righe spezzate o vuote, campi extra, valori non finiti, ID fuori intervallo e overflow della somma vengono rifiutati.",
+    "File C++: richiesto un separatore fra ID e valore; controllo di finitezza dei valori e della somma.",
+    "Stringhe C: rilevato e rifiutato il troncamento oltre 31 caratteri, distinguendolo da righe valide senza newline finale.",
+    "Passaggio per valore C e C++: esplicitato che la copia locale modificata viene scartata, eliminando l’avviso del compilatore.",
+    "Codice scaricabile e codice mostrato nelle lezioni sincronizzati."
+  ],
+  "studentEditor": {
+    "location": "Informatica, scheda Scrivi codice nei laboratori introduttivi di programmazione.",
+    "exercises": [
+      "Somma di due interi",
+      "Massimo con uguaglianza",
+      "Somma da 1 a n",
+      "Conteggio dei positivi",
+      "Fattoriale con caso base",
+      "Divisione intera con divisore nullo"
+    ],
+    "languages": [
+      "C11",
+      "C++17"
+    ],
+    "casesPerExercise": 4,
+    "correctSolutionExecutionsTested": 48,
+    "features": [
+      "Compilazione reale locale",
+      "Messaggi di errore",
+      "Confronto output atteso e ottenuto",
+      "Input libero",
+      "Bozze salvate nel browser",
+      "Teoria consultabile"
+    ],
+    "runtime": {
+      "type": "WebAssembly in worker",
+      "memoryMB": 16,
+      "timeLimitMsPerCase": 1500,
+      "outputBytes": 16384,
+      "preopenedDirectories": 0,
+      "hostFileAndNetworkFunctions": false
+    },
+    "verifiedErrors": [
+      "Output errato",
+      "Errore di compilazione",
+      "Ciclo infinito",
+      "Richiesta di memoria oltre il limite",
+      "Output infinito",
+      "Tentativo di apertura di file del computer"
+    ],
+    "compilerInputRestrictions": [
+      "Solo header standard consentiti",
+      "Niente macro o direttive aggiuntive",
+      "Niente include di file locali",
+      "Niente assembly o pragma",
+      "Massimo 32 KB di sorgente",
+      "Una compilazione alla volta"
+    ]
+  },
+  "sources": [
+    "https://github.com/mstorsjo/llvm-mingw/releases/tag/20261117",
+    "https://github.com/WebAssembly/wasi-sdk/releases/tag/wasi-sdk-34"
+  ],
+  "limits": [
+    "I frammenti sono compilati con librerie e contesto di prova dichiarati in scripts/verify-cpp.cjs: non sono presentati come programmi autonomi.",
+    "Le verifiche dello studente confrontano i quattro casi dichiarati per esercizio; non costituiscono una dimostrazione della correttezza su ogni possibile input.",
+    "Il runtime degli esercizi non offre file, rete o assembly. Gli esempi sui file sono verificati dalla suite nativa in cartelle di prova isolate."
+  ]
+}

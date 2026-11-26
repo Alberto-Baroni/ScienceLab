@@ -1,5 +1,5 @@
 #include <stdio.h>
-void copia(int x, int d) { x += d; }
+void copia(int x, int d) { x += d; (void)x; /* la copia locale viene scartata */ }
 void modifica(int *p, int d) { if (p != NULL) *p += d; }
 int main(void) {
     int x = 5;

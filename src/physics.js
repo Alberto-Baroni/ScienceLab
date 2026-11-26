@@ -215,7 +215,7 @@ const Science = (() => {
             case 'proporzioni': {
                 const y = p.kind === 1 ? p.k * p.x : p.kind === 2 ? p.k / p.x : p.k * p.x * p.x;
                 m.y = y;
-                m.ratio = p.kind === 2 ? p.x * y : y / p.x;
+                m.ratio = p.kind === 2 ? p.x * y : y / (p.kind === 3 ? p.x * p.x : p.x);
                 put('Valore di y', y, 'u');
                 put('Costante k', p.k, '');
                 put('Tipo di relazione', ['', 'Diretta', 'Inversa', 'Quadratica'][p.kind]);
@@ -469,15 +469,15 @@ const Science = (() => {
             }
             case 'magnetismo': {
                 const B = p.kind === 1 ? C.mu * p.current / (2 * Math.PI * p.radius) : C.mu * p.turns * p.current / p.length;
-                Object.assign(m, { B });
+                Object.assign(m, { B, circulation: C.mu * p.current * (p.kind === 1 ? 1 : p.turns) });
                 put('Campo magnetico', B * 1e6, 'µT');
                 put('Corrente', p.current, 'A');
-                put('Circuitazione su raggio r', C.mu * p.current, 'T·m');
+                put(p.kind === 1 ? 'Circuitazione attorno al filo' : 'Circuitazione concatenata con tutte le N spire', m.circulation, 'T·m');
                 break;
             }
             case 'lorentz': {
-                const charge = p.charge * C.e, mass = p.mass * C.me, B = p.field * 1e-3, v = p.speed * 1e5, vp = v * Math.sin(rad(p.angle)), vz = v * Math.cos(rad(p.angle)), omega = charge * B / mass, r = charge === 0 ? 0 : mass * vp / (Math.abs(charge) * B), T = charge === 0 ? 0 : 2 * Math.PI / Math.abs(omega);
-                Object.assign(m, { force: Math.abs(charge) * vp * B, r, omega, T, pitch: vz * T, x: r * Math.cos(omega * t), y: r * Math.sin(omega * t), z: vz * t });
+                const charge = p.charge * C.e, mass = p.mass * C.me, B = p.field * 1e-3, v = p.speed * 1e5, vp = v * Math.sin(rad(p.angle)), vz = p.angle === 90 ? 0 : v * Math.cos(rad(p.angle)), omega = -charge * B / mass, r = charge === 0 ? 0 : mass * vp / (Math.abs(charge) * B), T = charge === 0 ? 0 : 2 * Math.PI / Math.abs(omega);
+                Object.assign(m, { force: Math.abs(charge) * vp * B, r, omega, T, vp, vz, pitch: vz * T, x: charge === 0 ? vp * t : r * Math.cos(omega * t), y: charge === 0 ? 0 : r * Math.sin(omega * t), z: vz * t });
                 put('Forza magnetica', m.force, 'N');
                 put('Raggio dell’elica', charge === 0 ? 'Traiettoria rettilinea' : r, 'm');
                 put('Passo dell’elica', charge === 0 ? '—' : m.pitch, 'm');

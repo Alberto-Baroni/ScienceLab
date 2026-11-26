@@ -27,7 +27,7 @@ async function solveRound(page,id,level,round){
 
 for(const subject of ['physics','chemistry','mathematics','computing','biology'])test(subject+': minigiochi giocabili nei tre livelli, punteggi e persistenza',async({page})=>{
  test.setTimeout(180000);const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('/?subject='+subject);await page.locator('#games-nav').click();
- const ids=await page.evaluate(()=>LABS.filter(l=>GAMES[l.id]?.courseGame).map(l=>l.id));expect(ids.length).toBe(5);
+ const ids=await page.evaluate(()=>LABS.filter(l=>GAMES[l.id]?.courseGame).map(l=>l.id));expect(ids.length).toBe(subject==='computing'?8:5);
  for(const id of ids){
   await page.locator(`.card-open[data-lab="${id}"]`).click();
   for(const level of ['facile','medio','difficile']){
@@ -39,7 +39,7 @@ for(const subject of ['physics','chemistry','mathematics','computing','biology']
   }
   await page.locator('[data-back]').click();
  }
- await page.reload();await expect(page.locator('#progress-count')).toHaveText('5');expect(errors).toEqual([]);
+ await page.reload();await expect(page.locator('#progress-count')).toHaveText(String(ids.length));expect(errors).toEqual([]);
 });
 
 test('Errori, reset e cambio di livello non assegnano vittorie; giochi usabili su mobile',async({page})=>{

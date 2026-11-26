@@ -7,7 +7,10 @@
     "start": "node server.cjs",
     "test": "npm run build && node --test tests/*.test.cjs",
     "build": "tsc -p tsconfig.json",
-    "test:ui": "node test-ui.cjs"
+    "test:ui": "node test-ui.cjs",
+    "test:cpp": "node scripts/verify-cpp.cjs",
+    "setup:compilers": "node scripts/setup-compilers.cjs",
+    "setup:python": "node scripts/setup-python.cjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.56.1",

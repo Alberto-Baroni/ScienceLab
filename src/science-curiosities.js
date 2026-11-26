@@ -12,7 +12,7 @@
  impulso:'Airbag e protezioni aumentano il tempo della decelerazione: per uno stesso impulso, la forza media può diminuire.',
  'urti-obliqui':'Nell’urto elastico ideale fra masse uguali, con una inizialmente ferma, le due velocità finali sono perpendicolari nei casi non degeneri.',
  orbite:'Il satellite non ha bisogno di una spinta continua lungo un’orbita ideale: la gravità curva continuamente il suo vettore velocità.',
- rotante:'La forza di Coriolis cambia verso quando si inverte la rotazione del riferimento. Una traiettoria rettilinea può apparire curva.',
+ rotante:'A parità di velocità relativa, la forza di Coriolis cambia verso quando si inverte la rotazione del riferimento. Una traiettoria rettilinea può apparire curva.',
  'cinetica-gas':'Alla stessa temperatura, molecole più leggere hanno in media velocità maggiori: la temperatura non assegna la stessa velocità a tutti i gas.',
  termodinamica:'Un’espansione può raffreddare un gas anche senza scambio di calore: il lavoro può essere fornito a spese dell’energia interna.',
  carnot:'Nessuna macchina ciclica fra due sorgenti può superare il rendimento di Carnot. Il limite dipende dalle temperature assolute.',

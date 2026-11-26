@@ -20,9 +20,9 @@ test('C/C++: copia, puntatori, riferimenti, stringhe e limiti hanno esiti indipe
  }
 });
 
-test('25 nuovi giochi: ogni round ha soluzione univoca e rifiuta risposte scorrette',()=>{
+test('28 giochi: ogni round ha soluzione univoca e rifiuta risposte scorrette',()=>{
  const c=fixture(),G=c.CourseGames;
- assert.equal(Object.keys(G.games).length,25);
+ assert.equal(Object.keys(G.games).length,28);
  for(const s of ['physics','chemistry','mathematics','computing','biology'])assert.ok(Object.keys(c.ScienceCatalogs[s].games).length>=5);
  for(const id of Object.keys(G.games))for(const level of ['facile','medio','difficile'])for(let round=0;round<3;round++){
   const q=G.challenge(id,level,round);assert.ok(q.prompt);assert.ok(q.hint);

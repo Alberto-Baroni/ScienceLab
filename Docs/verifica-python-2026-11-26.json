@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-26",
+  "status": "superato",
+  "course": {
+    "location": "Informatica → Percorso Python",
+    "laboratories": 9,
+    "stages": 3,
+    "guidedCases": 27,
+    "topics": ["Variabili, tipi, input e output", "Operatori e divisione floor", "Selezioni, cicli e range", "Funzioni e ricorsione", "Liste e copie", "Stringhe Unicode e frequenze", "Record e dizionari", "File, with ed eccezioni", "Classi e invarianti"],
+    "theory": "Teoria e formule, procedimento con parametri correnti, tre esempi guidati per laboratorio, esempi agli estremi, casi limite e errori comuni. Consultazione contestuale senza uscire dall’attività.",
+    "downloadableExamples": 9,
+    "exampleOutputsVerified": 9,
+    "miniGames": 3,
+    "miniGameRoundsVerified": 27
+  },
+  "editor": {
+    "exercises": ["Somma", "Massimo", "Somma da 1 a n", "Conteggio positivi", "Fattoriale", "Divisione controllata", "Unicode e byte UTF-8", "Filtro e somma dei voti", "Righe numeriche ed eccezioni", "Classe Conto e istanze indipendenti"],
+    "casesPerExercise": 4,
+    "executionsPassed": 40,
+    "divisionSemantics": "Python -7//3=-3, C/C++ -7/3=-2: consegne, indizi e output attesi distinti.",
+    "featuresVerified": ["Input libero", "Diagnostica di sintassi", "Eccezioni di esecuzione", "Salvataggio separato per esercizio e linguaggio", "Ripristino del modello vuoto", "Cambio linguaggio", "Navigazione e ritorno al percorso", "Teoria contestuale", "Layout mobile a 390 px"],
+    "runtimeChecks": ["ZeroDivisionError", "EOFError", "Ciclo infinito interrotto", "Output infinito limitato", "Output Unicode", "File virtuali eliminati tra prove", "sys.exit(0) termina con successo", "Esecuzione senza richieste HTTPS esterne"]
+  },
+  "runtime": {
+    "name": "Pyodide",
+    "version": "0.28.3",
+    "installation": "npm run setup:python",
+    "directory": ".tools/pyodide-0.28.3",
+    "execution": "Interprete Python in un nuovo worker del browser per ogni caso, senza avviare processi Python del sistema.",
+    "executionTimeLimitMs": 2000,
+    "startupTimeLimitMs": 45000,
+    "outputLimitBytes": 16384,
+    "sourceLimitBytes": 32768,
+    "inputLimitBytes": 65536,
+    "sha256": {
+      "pyodide.js": "24a458425dcb4ea9836eb5ce26701d18cb769374e2b79247602ba605bf093278",
+      "pyodide.asm.js": "b22e5831eade9ff10e6fe2c811c68688cd91f10154377b4f80debcf5bafa1e56",
+      "pyodide.asm.wasm": "5effb6a1a6cc4a1a85bec4622701aa797c031e1de923cbbaf2ad47abdc4ab325",
+      "python_stdlib.zip": "71fee17f88a6260ec8c9c7c063533ee59c021fdc88a1ce76247378d3c4a35f4c",
+      "pyodide-lock.json": "f6e6f42f451f42affbbcddb00e8c9a3278dcbf399f57aab9f3f568839a7ff4a6"
+    }
+  },
+  "applicationChecks": {
+    "unitTestsPassed": 66,
+    "pythonBrowserTestsPassed": 5,
+    "cppEditorBrowserTestsPassed": 5,
+    "regressions": "Cataloghi delle sei materie, curricoli, teoria, percorso C/C++, minigiochi di informatica, punteggi e persistenza.",
+    "currentAudit": {"laboratories": 267, "guidedCases": 801, "configurations": 7390, "questionEvaluations": 22170, "timeStates": 21054}
+  },
+  "sources": [
+    "https://docs.python.org/3/tutorial/",
+    "https://docs.python.org/3/tutorial/introduction.html",
+    "https://pyodide.org/en/0.28.3/usage/webworker.html",
+    "https://pyodide.org/en/0.28.3/usage/streams.html",
+    "https://cdn.jsdelivr.net/pyodide/v0.28.3/full/"
+  ],
+  "limits": [
+    "La verifica confronta quattro casi dichiarati per esercizio: non dimostra la correttezza su ogni input e non valuta automaticamente lo stile o la struttura della soluzione.",
+    "La memoria Python è gestita dal browser; non si applica il limite di 16 MB del runtime C/C++.",
+    "Il runtime è quello del browser con file virtuali. Non è un ambiente Python desktop e non installa pacchetti aggiuntivi o interfacce grafiche native.",
+    "Le scene parametriche tracciano i modelli dichiarati; l’esecuzione del codice libero è nella scheda Scrivi codice."
+  ]
+}

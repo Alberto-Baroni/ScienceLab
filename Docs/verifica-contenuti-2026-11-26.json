@@ -1,0 +1,217 @@
+{
+  "date": "2026-11-26",
+  "status": "verificato_con_correzioni",
+  "coverage": {
+    "subjects": 6,
+    "laboratories": 258,
+    "guidedCases": 774,
+    "configurations": 7218,
+    "questionEvaluations": 21654,
+    "timeStates": 20538,
+    "atomicElements": 118,
+    "courseModels": 142,
+    "additionalExercisesRecalculated": 30,
+    "staticStudyLessons": 67,
+    "downloadableProgramsCompared": 21
+  },
+  "method": {
+    "exhaustiveWithinControls": "Per ogni laboratorio: dati predefiniti, tre casi, tutte le combinazioni degli estremi, ogni opzione discreta e dodici configurazioni pseudocasuali riproducibili. Controllati domini dei parametri, finitezza, presenza e unicità delle opzioni e completezza dei formulari. Seme 20261126.",
+    "independentChecks": "Calcoli distinti e invarianti su urti e lanci, Ampère, Lorentz, scene 3D, derivate di campi e circuiti, massa e carica negli equilibri, stechiometria, cambi di fase, genotipi, ingrandimento, configurazioni elettroniche e capitalizzazione dei versamenti. Le verifiche già presenti coprono anche ottica, termodinamica, algoritmi, probabilità, leve, carrucole e Karnaugh.",
+    "manualReview": "Revisione dei testi teorici, formule, ipotesi ed esempi statici nei cataloghi e nei moduli didattici. Confronto con fonti primarie per i punti specialistici riportati sotto."
+  },
+  "corrections": [
+    {
+      "id": "laurenzio",
+      "before": "Configurazione importata [Rn]7s2 5f14 6d1.",
+      "after": "Configurazione fondamentale [Rn]5f14 7s2 7p1 secondo NIST; corretto anche il conteggio del guscio esterno.",
+      "files": [
+        "src/data/elements.js",
+        "src/science-catalog.js"
+      ]
+    },
+    {
+      "id": "nomi-elementi",
+      "before": "Molti valori ItalianName erano ancora in inglese.",
+      "after": "Nomi italiani uniformati, compresi rubidio, laurenzio, cripton, darmstadio e tennesso; mantenuti i nomi originali nel campo Name.",
+      "files": [
+        "src/data/elements.js"
+      ]
+    },
+    {
+      "id": "microscopio",
+      "before": "Il prodotto obiettivo × oculare era usato come ingrandimento lineare per una dimensione in mm.",
+      "after": "Distinti ingrandimento totale angolare e immagine intermedia dell’obiettivo: 20 µm con obiettivo 40× e oculare 10× producono immagine intermedia di 0,8 mm, con ingrandimento totale 400×.",
+      "files": [
+        "src/course-biology.js"
+      ]
+    },
+    {
+      "id": "ampere",
+      "before": "Anche per il solenoide la circuitazione mostrava μ0 I.",
+      "after": "Per un cammino concatenato con tutte le N spire si mostra μ0 N I; per il filo resta μ0 I.",
+      "files": [
+        "src/science.ts"
+      ]
+    },
+    {
+      "id": "lorentz",
+      "before": "Verso angolare incoerente con q(v×B) in coordinate con B lungo z; la particella neutra perdeva la componente trasversale della traiettoria.",
+      "after": "Corretto il segno della pulsazione e conservate entrambe le componenti del moto neutro; il passo è esattamente zero a 90°.",
+      "files": [
+        "src/science.ts"
+      ]
+    },
+    {
+      "id": "lorentz-scena",
+      "before": "Il disegno mostrava sempre un’elica con avanzamento assiale, anche a 90°, e lasciava una traccia elicoidale per q=0.",
+      "after": "La traccia usa raggio, passo e tempo fisici: circonferenza a 90°, elica negli altri casi carichi e retta per q=0.",
+      "files": [
+        "src/science-view.js"
+      ]
+    },
+    {
+      "id": "hess-calorimetro",
+      "before": "Q/(mc) veniva esteso oltre l’ebollizione, prevedendo acqua liquida sopra 100 °C a pressione atmosferica.",
+      "after": "Campione distinto d’acqua inizialmente a 20 °C e circa 1 atm: riscaldamento, vaporizzazione a 100 °C e riscaldamento del vapore, con bilancio energetico completo nel modello.",
+      "files": [
+        "src/course-physical.js"
+      ]
+    },
+    {
+      "id": "proporzioni",
+      "before": "La metainformazione della legge quadratica restituiva y/x come costante.",
+      "after": "Per la legge quadratica si usa y/x², che restituisce k; invarianti diretta e inversa verificati separatamente.",
+      "files": [
+        "src/science.ts"
+      ]
+    },
+    {
+      "id": "esempi-parametrici",
+      "before": "Gli esempi agli estremi potevano usare la domanda originaria del laboratorio, talvolta fissa o con ipotesi precedenti.",
+      "after": "Gli esempi usano il caso parametrico del catalogo corrente: misure e lanci da quota non nulla restano coerenti con i dati.",
+      "files": [
+        "src/theory-support.js"
+      ]
+    },
+    {
+      "id": "lancio-da-quota",
+      "before": "La formula sintetica ometteva h0 anche dopo l’introduzione del controllo quota iniziale.",
+      "after": "Mostrata y=h0+v0 sin(theta)t−gt²/2.",
+      "files": [
+        "src/extensions.js"
+      ]
+    },
+    {
+      "id": "misure",
+      "before": "Gli scarti erano chiamati simmetrici e il loro fattore di scala era chiamato incertezza strumentale.",
+      "after": "Scarti deterministici a media nulla; controllo rinominato scala degli scarti simulati. La semidispersione resta calcolata dalle letture.",
+      "files": [
+        "src/catalog.js"
+      ]
+    },
+    {
+      "id": "cellule",
+      "before": "Affermazione universale su DNA e ribosomi in tutte le cellule.",
+      "after": "Distinta l’organizzazione cellulare di base dalle eccezioni delle cellule specializzate, come gli eritrociti maturi dei mammiferi.",
+      "files": [
+        "src/course-biology.js",
+        "src/study-data.js"
+      ]
+    },
+    {
+      "id": "condizioni-formule-biologia",
+      "before": "Il terzo campo delle formule era ignorato nel caricamento: sparivano le unità di R nell’osmosi e l’ipotesi wB=1 nella selezione aploide.",
+      "after": "Conservate e visualizzate le condizioni specifiche insieme alla formula.",
+      "files": [
+        "src/course-biology.js"
+      ]
+    },
+    {
+      "id": "coriolis",
+      "before": "L’inversione della forza con Ω era affermata senza fissare la velocità relativa.",
+      "after": "Esplicitata la condizione a parità di velocità relativa.",
+      "files": [
+        "src/science-curiosities.js"
+      ]
+    },
+    {
+      "id": "momento-angolare",
+      "before": "La condizione sul polo per dL/dt=τ era incompleta.",
+      "after": "Specificato polo fisso nel riferimento inerziale oppure centro di massa, con massa costante.",
+      "files": [
+        "src/knowledge.js"
+      ]
+    },
+    {
+      "id": "campioni-colligative",
+      "before": "Molalità e frazione molare erano indipendenti, ma potevano sembrare proprietà dello stesso campione.",
+      "after": "Esplicitato che il caso di Raoult è un altro campione rispetto ai calcoli crioscopico ed ebullioscopico.",
+      "files": [
+        "src/course-physical.js"
+      ]
+    }
+  ],
+  "validation": {
+    "unitTests": 62,
+    "unitCommand": "npm test",
+    "browserTests": 55,
+    "browserCommand": "npx playwright test",
+    "browserStatus": "tutti_superati; ultimi ritocchi testuali verificati anche nella suite mirata",
+    "gitDiffCheck": "superato"
+  },
+  "sources": [
+    {
+      "topic": "Configurazione fondamentale di Lr",
+      "url": "https://physics.nist.gov/cgi-bin/Elements/elInfo.pl?context=frames&element=103"
+    },
+    {
+      "topic": "Nomi italiani degli elementi",
+      "url": "https://tavolaperiodica.zanichelli.it/assets/zanichelli_tavola_periodica.pdf"
+    },
+    {
+      "topic": "Legge di Ampère",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/12-5-amperes-law"
+    },
+    {
+      "topic": "Solenoide e corrente concatenata",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/12-6-solenoids-and-toroids"
+    },
+    {
+      "topic": "Moto di particelle in un campo magnetico",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field"
+    },
+    {
+      "topic": "Ingrandimento del microscopio",
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/2-8-microscopes-and-telescopes"
+    },
+    {
+      "topic": "Calore latente e cambi di fase",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes"
+    },
+    {
+      "topic": "Meiosi e conteggio cromosomico",
+      "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis"
+    }
+  ],
+  "limits": [
+    "I controlli estesi su tutti i casi verificano proprietà strutturali e numeriche; non costituiscono una dimostrazione formale di ogni frase teorica o di ogni modello.",
+    "I 118 elementi sono controllati per identità, conteggio elettronico e capacità dei sottolivelli. Non è stato sostituito l’archivio PubChem con una nuova raccolta di ogni proprietà numerica esterna; i campi mancanti e quelli previsti teoricamente restano dichiarati come tali.",
+    "Limite C/C++ risolto nella verifica successiva: tutti i 22 programmi autonomi e i 20 frammenti sono stati compilati ed eseguiti. Vedi verifica-cpp-2026-11-26.json.",
+    "Restano le approssimazioni didattiche dichiarate nei singoli modelli, incluse idealità e parametri costanti."
+  ],
+  "pythonFollowUp": {
+    "report": "verifica-python-2026-11-26.json",
+    "addedLaboratories": 9,
+    "currentLaboratories": 267,
+    "currentGuidedCases": 801,
+    "currentConfigurations": 7390,
+    "exampleOutputsPassed": 9,
+    "practiceExecutionsPassed": 40
+  },
+  "cppFollowUp": {
+    "report": "verifica-cpp-2026-11-26.json",
+    "compiled": 42,
+    "executions": 107,
+    "passed": 107
+  }
+}

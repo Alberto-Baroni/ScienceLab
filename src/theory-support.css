@@ -1,0 +1,22 @@
+.theory-help { position: fixed; right: 24px; bottom: 24px; z-index: 30; max-width: calc(100vw - 32px); box-shadow: 0 4px 22px #102d3430; background: var(--paper, #f5f8ee); color: var(--ink, #173c38); border: 2px solid currentColor; }
+.theory-control-help { display: block; background: transparent; color: inherit; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 6px 0; margin-bottom: 5px; font: inherit; font-size: .8rem; text-align: left; }
+.theory-dialog { width: min(960px, calc(100vw - 24px)); max-width: calc(100vw - 24px); max-height: calc(100dvh - 24px); padding: 0; border: 1px solid #66867b; border-radius: 16px; background: var(--paper, #f5f8ee); color: var(--ink, #173c38); overflow: auto; }
+.theory-dialog::backdrop { background: #102d3499; }
+.theory-dialog-bar { position: sticky; top: 0; z-index: 1; display: flex; gap: 12px; align-items: center; justify-content: space-between; padding: 16px 20px; background: var(--paper, #f5f8ee); border-bottom: 1px solid #66867b; }
+.theory-dialog-bar h2 { margin: 0; font-size: 1.15rem; }
+.theory-dialog-bar button { flex-shrink: 0; }
+.theory-dialog-body { padding: 0 20px 24px; }
+.theory-dialog .lesson { padding: 20px 0; box-shadow: none; background: transparent; }
+.theory-dialog .lesson p, .theory-dialog .lesson li { font-size: 14px; line-height: 1.75; }
+.theory-dialog p, .theory-dialog li, .theory-dialog td { overflow-wrap: anywhere; }
+.theory-boundary { border: 1px solid #66867b60; border-radius: 10px; padding: 12px 16px; margin: 12px 0; }
+.theory-boundary summary { cursor: pointer; font-weight: 600; }
+.theory-boundary article + article { border-top: 1px solid #66867b60; margin-top: 16px; }
+.theory-extension { margin-bottom: 72px; }
+@media(max-width: 600px) {
+ .theory-help { right: 12px; bottom: 12px; }
+ .theory-dialog-bar { padding: 12px; align-items: flex-start; }
+ .theory-dialog-bar h2 { font-size: 1rem; }
+ .theory-dialog-body { padding: 0 12px 16px; }
+}
+@media print { .theory-help, .theory-control-help { display: none; } }
