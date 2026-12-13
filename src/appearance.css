@@ -1,0 +1,32 @@
+:root[data-theme=dark] { color-scheme: dark; }
+:root[data-theme=light] { color-scheme: light; }
+
+#appearance-dialog {
+  width: min(22rem, calc(100% - 24px));
+  padding: clamp(16px, 5vw, 32px);
+}
+#appearance-dialog form, #appearance-dialog form > div { display: grid; gap: .5rem; }
+#appearance-dialog form { gap: 1.25rem; }
+#appearance-title { margin: 0; }
+#appearance-dialog select {
+  font: inherit;
+  padding: .5em;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+#appearance-dialog button { justify-self: end; font: inherit; }
+.topbar { height: auto; min-height: 79px; flex-wrap: wrap; gap: 8px; }
+.top-actions { margin-left: auto; }
+.lab-tabs, .subject-numbers { flex-wrap: wrap; }
+.subject-card-content, .card-content { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .topbar { min-height: 52px; padding-block: 8px; }
+  .top-actions .school-tag { display: none; }
+}
+@media screen {
+  html[data-theme=dark] :is(.subject-card p, .subject-numbers, .subject-method p, .subject-intro h1 em, .eyebrow, .lab-tab.active) { color: #b6cdc1; }
+  html[data-theme=dark] :is(.nav-item:hover, .progress-banner, .date-pill, .avatar, .course-checks span) { background: #30453f; color: var(--ink); }
+  html[data-theme=dark] :is(.oop-guide, .oop-card, .oop-pillars li, .oop-relation > div) { background: #1c2c32; border-color: var(--line); color: var(--ink); }
+  html[data-theme=dark] :is(.oop-relation, .oop-card .oop-remember, .oop-guide pre, .course-code pre) { background: #263b3e; color: var(--ink); }
+  html[data-theme=dark] .oop-relation figcaption { color: var(--muted); }
+}

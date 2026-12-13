@@ -1,0 +1,31 @@
+const {test, expect} = require('@playwright/test');
+
+test('Aspetto ingrandisce il testo e mantiene le scelte nella home e nei laboratori', async ({page}) => {
+  await page.setViewportSize({width: 390, height: 844});
+  await page.emulateMedia({colorScheme: 'dark'});
+  await page.goto('/');
+  const root = page.locator('html');
+  await expect(root).toHaveAttribute('data-theme', 'dark');
+  const heading = page.locator('h1');
+  const initialSize = await heading.evaluate(el => parseFloat(getComputedStyle(el).fontSize));
+  const appearance = page.getByRole('button', {name: 'Aspetto'});
+  await appearance.click();
+  await page.getByLabel('Dimensione del testo').selectOption('200');
+  await page.getByLabel('Tema', {exact: true}).selectOption('light');
+  await page.keyboard.press('Escape');
+  await expect(appearance).toBeFocused();
+  await expect(heading).toHaveCSS('font-size', initialSize * 2 + 'px');
+  expect(await root.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
+  await page.reload();
+  await expect(root).toHaveAttribute('data-theme', 'light');
+  await expect(heading).toHaveCSS('font-size', initialSize * 2 + 'px');
+  await page.goto('/?subject=physics');
+  await page.locator('.card-open[data-lab="stevino"]').click();
+  await page.locator('.customization summary').click();
+  await page.locator('#theme').selectOption('dark');
+  await appearance.click();
+  await expect(page.locator('#appearance-theme')).toHaveValue('dark');
+  await page.getByLabel('Tema', {exact: true}).selectOption('light');
+  await page.getByRole('button', {name: 'Chiudi', exact: true}).click();
+  await expect(page.locator('#theme')).toHaveValue('light');
+});

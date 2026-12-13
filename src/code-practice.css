@@ -2,7 +2,7 @@
 .code-selectors { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
 .code-selectors label { display: grid; gap: 8px; flex: 1; min-width: 150px; }
 .code-selectors select { width: 100%; padding: 10px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; }
-.code-practice textarea { display: block; width: 100%; min-width: 0; padding: 14px; margin: 10px 0 18px; color: var(--ink); background: var(--paper); border: 1px solid #72988d; border-radius: 6px; font: 14px/1.65 Consolas, monospace; resize: vertical; tab-size: 4; }
+.code-practice textarea { display: block; width: 100%; min-width: 0; padding: 14px; margin: 10px 0 18px; color: var(--ink); background: var(--paper); border: 1px solid #72988d; border-radius: 6px; font: 0.875rem/1.65 Consolas, monospace; resize: vertical; tab-size: 4; }
 #code-source { min-height: 300px; }
 .code-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .code-practice pre { max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; }

@@ -32,3 +32,24 @@ test('Biblioteca: approfondimento e ritorno al laboratorio',async({page})=>{
  await expect(page.locator('[data-tab="theory"]')).toHaveAttribute('aria-selected','true');
  await expect(page.locator('#lesson')).toContainText('R=−1');
 });
+
+test('Biblioteca: ricerca per macroarea e principio applicato', async ({page}) => {
+  await page.goto('/?subject=physics');
+  await page.locator('#library-nav').click();
+  const search = page.locator('#library-search');
+  const card = page.locator('.knowledge-card').filter({has: page.locator('[data-lab="proiettile"]')});
+  await expect(card).not.toHaveAttribute('open', '');
+  await expect(card.locator('.library-topic')).toBeVisible();
+  for (const width of [1440, 390]) {
+    await page.setViewportSize({width, height: 900});
+    const title = await card.locator('.library-title').boundingBox();
+    const metadata = await card.locator('.library-topic b').first().boundingBox();
+    expect(metadata.y).toBeGreaterThan(title.y + title.height);
+    expect(metadata.x + metadata.width).toBeLessThanOrEqual(width);
+  }
+  for (const query of ['moto parabolico', 'indipendenza dei moti di Galileo']) {
+    await search.fill(query);
+    await expect(card.locator('summary')).toBeVisible();
+    await expect(card.locator('summary')).toContainText(query, {ignoreCase:true});
+  }
+});

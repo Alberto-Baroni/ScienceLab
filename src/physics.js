@@ -485,7 +485,7 @@ const Science = (() => {
                 break;
             }
             case 'conduttore': {
-                const F = p.field * p.current * p.length * Math.sin(rad(p.angle));
+                const F = p.field * p.current * p.length * (p.angle === 180 ? 0 : Math.sin(rad(p.angle)));
                 Object.assign(m, { force: F });
                 put('Forza sul conduttore', F, 'N');
                 put('Campo magnetico', p.field, 'T');
@@ -519,7 +519,7 @@ const Science = (() => {
                 break;
             }
             case 'maxwell': {
-                const frequency = 10 ** p.exponent, lambda = C.c / frequency, B = p.field / C.c, I = .5 * C.eps * C.c * p.field * p.field * Math.cos(rad(p.polarizer)) ** 2;
+                const frequency = 10 ** p.exponent, lambda = C.c / frequency, B = p.field / C.c, I = .5 * C.eps * C.c * p.field * p.field * (p.polarizer === 90 ? 0 : Math.cos(rad(p.polarizer)) ** 2);
                 Object.assign(m, { frequency, lambda, B, intensity: I, photon: C.h * frequency / C.e });
                 put('Lunghezza d’onda', lambda, 'm');
                 put('Ampiezza magnetica', B, 'T');
