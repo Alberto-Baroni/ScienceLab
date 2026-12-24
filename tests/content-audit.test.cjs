@@ -18,7 +18,7 @@ function configurations(lab){
  })));
  return configs;
 }
-test('Audit di tutti i laboratori, 801 casi, selettori e combinazioni degli estremi',t=>{
+test('Audit di tutti i laboratori, 930 casi, selettori e combinazioni degli estremi',t=>{
  let labs=0,cases=0,configs=0,questions=0,states=0;
  for(const subject of ['physics','chemistry','mathematics','computing','biology','finance'])for(const lab of S[subject].labs){
   labs++;const k=S[subject].knowledge[lab.id];assert.ok(k.explain&&k.formulas.length,lab.id);
@@ -42,7 +42,7 @@ test('Audit di tutti i laboratori, 801 casi, selettori e combinazioni degli estr
    }
   }
  }
- assert.equal(labs,267);assert.equal(cases,801);
+ assert.equal(labs,310);assert.equal(cases,930);
  t.diagnostic(`${labs} laboratori; ${cases} casi; ${configs} configurazioni; ${questions} domande; ${states} stati temporali.`);
 });
 test('30 esercizi aggiuntivi: risposte ricalcolate indipendentemente',()=>{

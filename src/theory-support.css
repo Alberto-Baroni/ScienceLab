@@ -31,3 +31,12 @@
 }
 .library-topic b { font-weight: 600; margin-right: .25em; }
 .library-title { font-weight: inherit; }
+.worked-problem + .worked-problem {
+  border-top: 1px solid var(--line);
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+}
+.worked-problem .eyebrow { margin-bottom: .35rem; }
+.worked-problem h4 { margin: .25rem 0 .6rem; }
+.worked-problem { overflow-wrap: anywhere; }
+#problem-level { margin: .35rem 1rem .35rem .25rem; }

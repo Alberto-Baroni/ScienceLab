@@ -11,7 +11,7 @@ test('Tutti i 99 casi cambiano dati e risolvono la domanda del livello',async({p
 });
 test('Teoria, curiosità e formulario ricercabile anche su mobile',async({page})=>{
  await open(page,'stevino');await page.getByRole('tab',{name:'03 · La teoria'}).click();await expect(page.locator('.formula-table tbody tr')).toHaveCount(5);await expect(page.locator('.curiosity')).toContainText('vasi comunicanti');
- await page.locator('#library-nav').click();await expect(page.locator('.knowledge-card')).toHaveCount(88);await page.locator('#library-search').fill('barometro');await expect(page.locator('.knowledge-card:visible')).toHaveCount(1);
+ await page.locator('#library-nav').click();await expect(page.locator('.knowledge-card')).toHaveCount(107);await page.locator('#library-search').fill('barometro');await expect(page.locator('.knowledge-card:visible')).toHaveCount(1);
  await page.setViewportSize({width:390,height:844});await page.screenshot({path:'test-results/biblioteca-mobile.png',fullPage:true});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
 test('Parametri numerici, tema, salvataggio e import/export configurazioni',async({page})=>{

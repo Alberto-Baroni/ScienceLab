@@ -24,6 +24,43 @@ const chromosome=(x,y,dup=true,col=C.purple)=>dup?line(x-8,y-15,x+8,y+15,col,5)+
 function render(modelId,p){
  const model=CourseEngine.models[modelId],r=CourseEngine.evaluate(modelId,p),a=r.art,V=model.visual;let out='';
  switch(V){
+ case 'relation-table':{
+   const first=model.controls[0], key=first[0];
+   const samples=[first[2],p[key],first[3]].map(value=>{
+     const sample=CourseEngine.evaluate(modelId,{...p,[key]:value});
+     return [value,...sample.values.map(row=>CurriculumUnits.format(row[1]))];
+   });
+   out=text(model.title,400,45,20)
+     +text('Variazione di '+first[1].toLowerCase()+' · altri dati fissi',400,88,17)
+     +table([key,...model.formulas.map(row=>row[0].split('=')[0])],samples,50,115,700,1);
+   r.values.forEach(([label,value,unit],i)=>{
+     out+=text(label,75,295+i*40,18,C.ink,'start')+text(CurriculumUnits.format(value)+' '+unit,720,295+i*40,19,C.green,'end');
+   });
+   break;
+ }
+ case 'motion-composition':{
+   const scale=130/Math.max(1,Math.abs(a.drag),Math.abs(a.dx),Math.abs(a.dy));
+   const start=400, baseline=205, corner=start+a.drag*scale;
+   const x=start+a.dx*scale, y=baseline-a.dy*scale;
+   out=text('Spostamenti in '+p.t+' s · vista dall’alto',400,32,21)
+     +line(80,baseline,720,baseline)+line(start,55,start,355)
+     +text('+x',745,211)+text('+y',425,65)
+     +text('Nastro',125,390,19,C.blue)+text('Robot sul nastro',375,390,19,C.red)
+     +text('Risultante al suolo',645,390,19,C.green);
+   // Distanzia le frecce collineari mantenendo le stesse ascisse.
+   const offset=a.dy===0||a.drag===0 ? 20 : 0;
+   if(a.drag) out+=arrow(start,baseline-offset,corner,baseline-offset,C.blue);
+   if(x!==corner||y!==baseline){
+     const shift=a.dy===0 ? 20 : 0;
+     const left=a.drag===0&&a.dy!==0 ? offset : 0;
+     out+=arrow(corner-left,baseline+shift,x-left,y+shift,C.red);
+   }
+   if(a.dx||a.dy) out+=arrow(start,baseline,x,y,C.green);
+   else out+=text(p.t===0?'Istante iniziale':'Fermo rispetto al pavimento',400,295,19,C.green);
+   out+=circle(start,baseline,4,C.ink,C.ink)+circle(x,y,6,C.white,C.green)
+     +text('Δx = '+a.dx+' m',110,90,19)+text('Δy = '+a.dy+' m',110,118,19);
+   break;
+ }
  case 'finance-cashflow':{const max=Math.max(1,...a.bars.map(Math.abs));out=text(model.title,400,45,21)+line(390,90,390,345,C.muted);a.bars.forEach((v,i)=>{const y=110+i*85,w=Math.abs(v)/max*280;out+=text(a.labels[i],55,y-12,15,C.ink,'start')+rect(v<0?390-w:390,y,w||1,25,v<0?C.red:C.green,'none',3)+text(fmt(v)+' '+r.values[i][2],55,y+22,18,C.ink,'start');});out+=text('Scenario ipotetico · valori prima delle imposte',400,400,15,C.muted);break;}
  case 'finance-growth':{const max=Math.max(1,...a.rows.flatMap(v=>[v.balance,v.simple,v.paid])),min=Math.min(0,...a.rows.map(v=>v.simple)),X=t=>80+640*t/p.years,Y=v=>315-235*(v-min)/(max-min);out=line(80,65,80,315,C.muted)+line(80,Y(0),735,Y(0),C.muted);for(const [key,color,label,x] of [['paid',C.muted,'Versamenti',160],['simple',C.blue,'Semplice',390],['balance',C.green,'Composto',620]]){const d=a.rows.map((v,i)=>(i?'L':'M')+X(v.year)+','+Y(v[key])).join('');out+=`<path d="${d}" fill="none" stroke="${color}" stroke-width="3"/>`+line(x-70,365,x-45,365,color,3)+text(label,x+15,371,16,color);}out+=text('Euro nominali · interessi reinvestiti nel composto',400,35,18)+text(fmt(max)+' €',80,60,14,C.muted)+text('0',80,339,14)+text(p.years+' anni',720,339,14)+text('Versamenti a fine mese · tassi costanti ipotetici',400,407,15,C.muted);break;}
  case 'venn':out=ellipse(310,215,165,115,'#dbece2')+ellipse(485,215,165,115,'#dce7f2',C.blue)+text('A',235,95,22)+text('B',555,95,22,C.blue)+text(a.a-a.common,245,220,29)+text(a.common,400,220,29,C.purple)+text(a.b-a.common,555,220,29,C.blue)+text('Solo A',245,265,15)+text('A ∩ B',400,265,15)+text('Solo B',555,265,15);break;

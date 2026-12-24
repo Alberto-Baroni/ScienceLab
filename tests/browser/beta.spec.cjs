@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 test('Tutti i laboratori renderizzano anche agli estremi',async({page})=>{
  test.setTimeout(60000);
  const errors=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('/?subject=physics');
- await expect(page.locator('.lab-card')).toHaveCount(88);await page.screenshot({path:'test-results/home.png',fullPage:true});
+ await expect(page.locator('.lab-card')).toHaveCount(107);await page.screenshot({path:'test-results/home.png',fullPage:true});
  const ids=await page.evaluate(()=>LABS.filter(l=>!l.science).map(l=>l.id));
  for(const id of ids){
   await page.locator(`.card-open[data-lab="${id}"]`).click();await page.getByRole('button',{name:'Pausa'}).click();await expect(page.locator('.metric')).toHaveCount(3);
@@ -28,7 +28,10 @@ test('Sfida con virgola e persistenza',async({page})=>{
 });
 test('Ricerca, filtro e assenza di connessioni esterne',async({page})=>{
  const remote=[];page.on('request',r=>{if(!r.url().startsWith('http://127.0.0.1:4173')&&!r.url().startsWith('data:'))remote.push(r.url());});await page.goto('/?subject=physics');
- await page.getByRole('textbox',{name:'Cerca laboratori'}).fill('parabolico');await expect(page.locator('.lab-card')).toHaveCount(1);
+ await page.getByRole('textbox',{name:'Cerca laboratori'}).fill('parabolico');
+ await expect(page.locator('.lab-card')).toHaveCount(2);
+ await expect(page.locator('.card-open[data-lab="proiettile"]')).toBeVisible();
+ await expect(page.locator('.card-open[data-lab="f-composizione"]')).toBeVisible();
  await page.getByRole('textbox',{name:'Cerca laboratori'}).fill('');await page.locator('.filter[data-filter="0"]').click();await expect(page.locator('.lab-card')).toHaveCount(6);expect(remote).toEqual([]);
 });
 test('Mobile senza overflow',async({page})=>{

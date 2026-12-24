@@ -39,8 +39,9 @@ window.PracticeNotebook = (() => {
     return ScienceCatalogs[lab.subject || 'physics'].years.find(year =>
       year.year >= 2 && year.units.some(unit => unit.labs.includes(lab.id)))?.year ?? lab.years?.[0];
   }
-  function problemArticle([,prompt,data,method,calculation,check], context = '') {
-    return '<article><h4>'+escape(prompt)+'</h4>'+context+'<p><strong>Dati e ipotesi</strong> '+escape(data)+'</p>'+
+  function problemArticle([,prompt,data,method,calculation,check,level,kind], context = '') {
+    const label = level ? '<p class="eyebrow">'+escape([level,kind].filter(Boolean).join(' · '))+'</p>' : '';
+    return '<article class="worked-problem">'+label+'<h4>'+escape(prompt)+'</h4>'+context+'<p><strong>Dati e ipotesi</strong> '+escape(data)+'</p>'+
       '<details><summary>Mostra lo svolgimento</summary><ol><li>'+escape(method)+'</li><li>'+
       escape(calculation)+'</li></ol><p><strong>Controllo e altri casi</strong> '+escape(check)+'</p></details></article>';
   }
@@ -53,20 +54,30 @@ window.PracticeNotebook = (() => {
       const areas = [...new Set(topics.map(topic => topic.area))].join(' · ');
       const keywords = [catalog.name, areas, ...labs.map(lab => lab.title), ...topics.map(topic => topic.principles), ...row.slice(1)];
       const context = '<p class="tiny-note">'+escape(catalog.name+' · '+areas)+'</p>';
-      return {text:normalize(keywords.join(' ')), html:problemArticle(row, context)};
+      return {text:normalize(keywords.join(' ')), level:row[6], kind:row[7], html:problemArticle(row, context)};
     });
     container.innerHTML = '<h1>Problemi con svolgimento</h1><label class="search library-search">Parole chiave <input type="search" id="problem-search" placeholder="Es. moto parabolico, attrito, probabilità"></label><p role="status"></p><section class="lesson" id="problem-results"></section>';
-    const input = container.querySelector('input');
+    const input = container.querySelector('#problem-search');
+    input.closest('label').insertAdjacentHTML('afterend',
+      '<label>Livello <select id="problem-level"><option value="">Tutti i livelli</option><option>Base</option><option>Intermedio</option><option>Avanzato</option></select></label> '+
+      '<label><input type="checkbox" id="problem-boundary"> Solo casi limite</label>');
+    const level = container.querySelector('#problem-level');
+    const boundary = container.querySelector('#problem-boundary');
     const results = container.querySelector('#problem-results');
     function filter() {
       const words = normalize(input.value).match(/[\p{L}\p{N}]+/gu) || [];
-      const matches = index.filter(entry => words.every(word => entry.text.includes(word)));
+      const matches = index.filter(entry =>
+        (!level.value || entry.level === level.value) &&
+        (!boundary.checked || entry.kind === 'Caso limite') &&
+        words.every(word => entry.text.includes(word)));
       results.innerHTML = matches.map(entry => entry.html).join('');
       results.hidden = !matches.length;
-      container.querySelector('[role=status]').textContent = matches.length === 0 ? 'Nessun problema trovato. Prova con meno parole.' :
+      container.querySelector('[role=status]').textContent = matches.length === 0 ? 'Nessun problema trovato. Modifica i filtri o le parole chiave.' :
         matches.length === 1 ? '1 problema trovato' : matches.length+' problemi trovati';
     }
     input.addEventListener('input', filter);
+    level.addEventListener('change', filter);
+    boundary.addEventListener('change', filter);
     filter();
     input.focus();
   }

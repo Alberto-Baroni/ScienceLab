@@ -132,7 +132,7 @@ function detail(lab){const model=window.CourseEngine?.registry[lab.id]?.model;re
 function parameters(lab,p){return lab.controls.map(c=>`${c[1]}: ${c[7]?c[7][p[c[0]]-c[2]]:fmt(p[c[0]])}${c[6]?' '+c[6]:''}`).join('; ');}
 function worked(lab,p,scenario){
  const entry=window.CourseEngine?.registry[lab.id];
- if(entry){const r=CourseEngine.evaluate(entry.model,p);return list(r.work)+`<ul>${r.values.map(v=>`<li><strong>${e(v[0])}:</strong> ${e(fmt(v[1]))} ${e(v[2])}</li>`).join('')}</ul>`;}
+ if(entry){const r=CourseEngine.evaluate(entry.model,p);return list(r.work)+`<ul>${r.values.map(v=>`<li><strong>${e(v[0])}:</strong> ${e(lab.visual==='course-relation-table'?CurriculumUnits.format(v[1]):fmt(v[1]))} ${e(v[2])}</li>`).join('')}</ul>`;}
  const q=(scenario||catalog(lab).cases[lab.id]?.[0]||lab).question(p);
  return `<p>${e(q.text)}</p>${list([q.hint,q.explain||q.hint])}<p><strong>Risultato: ${e(fmt(q.answer))} ${e(q.unit||'')}</strong></p>`;
 }

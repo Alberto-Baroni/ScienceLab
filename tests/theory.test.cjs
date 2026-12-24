@@ -1,7 +1,7 @@
 const {test}=require('node:test'),assert=require('node:assert/strict');
 const fs=require('node:fs'),vm=require('node:vm');
 function fixture(){const c=require('./course-fixture.cjs')();vm.runInContext(fs.readFileSync('src/theory-support.js','utf8'),c);return c;}
-test('Teoria ed esempi ai bordi disponibili per tutti i 267 laboratori',()=>{
+test('Teoria ed esempi ai bordi disponibili per tutti i 310 laboratori',()=>{
  const c=fixture();let total=0;
  for(const subject of ['physics','chemistry','mathematics','computing','biology','finance']){
   const cat=c.ScienceCatalogs[subject];
@@ -19,7 +19,7 @@ test('Teoria ed esempi ai bordi disponibili per tutti i 267 laboratori',()=>{
    assert.ok(lesson.includes('theory-extension'),lab.id);assert.ok(!/undefined|NaN/.test(lesson),lab.id);
    total++;
   }
- }assert.equal(total,267);
+ }assert.equal(total,310);
 });
 test('La spiegazione usa il procedimento del risultato richiesto, senza formula associata per indice',()=>{
  const c=fixture(),E=c.CourseEngine;

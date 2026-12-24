@@ -1,5 +1,35 @@
 (()=>{
 const {define:D,c,choice:s,result:R}=CourseEngine;
+add('motion-composition','motion-composition',[
+  c('u','Velocità del nastro lungo x',-6,6,1,3,'m/s'),
+  c('vx','Velocità relativa lungo x',-6,6,1,0,'m/s'),
+  c('vy','Velocità relativa lungo y',-6,6,1,4,'m/s'),
+  c('t','Tempo trascorso',0,10,1,2,'s')
+],
+ 'Un robot attraversa un nastro trasportatore. Per descriverne il moto dal pavimento somma lo spostamento del nastro e quello del robot rispetto al nastro nello stesso intervallo di tempo. La composizione dei moti è vettoriale. Scegli x positivo verso destra e y positivo verso l’alto nella vista in pianta. Somma separatamente le componenti con il loro segno e solo alla fine calcola il modulo. Con velocità concordi lungo una retta i moduli si sommano, con versi opposti si sottraggono in valore assoluto. Con velocità perpendicolari usa Pitagora. Per esempio, con il nastro a 3 m/s verso destra e il robot a 4 m/s in avanti, in 2 s il robot si sposta di 6 m a destra e 8 m in avanti. Dal pavimento percorre 10 m in linea retta. Il principio di indipendenza dei moti si applica anche al lancio parabolico senza attrito. La componente orizzontale resta uniforme mentre la gravità cambia quella verticale. Le due leggi orarie usano lo stesso tempo.',
+ [
+  ['v⃗ = u⃗ + v⃗ᵣ','Velocità al suolo = velocità di trascinamento + velocità relativa','m/s'],
+  ['vₓ = u + vᵣₓ, vᵧ = vᵣᵧ','Componenti della velocità al suolo con nastro lungo x','m/s'],
+  ['v = √(vₓ² + vᵧ²)','Modulo della velocità risultante su assi ortogonali','m/s'],
+  ['Δx = vₓt, Δy = vᵧt','Spostamenti simultanei a velocità costanti','m'],
+  ['s = vt = √(Δx² + Δy²)','Distanza percorsa nel moto rettilineo uniforme','m']
+ ],
+ 'Scegli il riferimento;Somma le componenti lungo ciascun asse;Calcola il modulo;Usa lo stesso tempo per entrambi i moti',
+ p=>{
+   const xSpeed = p.u + p.vx;
+   const speed = Math.hypot(xSpeed,p.vy);
+   const distance = speed*p.t;
+   return R([
+     ['Velocità lungo x rispetto al pavimento',xSpeed,'m/s'],
+     ['Modulo della velocità rispetto al pavimento',speed,'m/s'],
+     ['Distanza percorsa rispetto al pavimento',distance,'m']
+   ],[
+     `Il nastro trascina lungo x. vₓ = ${p.u} + (${p.vx}) = ${xSpeed} m/s.`,
+     `Le componenti al suolo sono ${xSpeed} e ${p.vy} m/s. Pitagora dà √((${xSpeed})² + (${p.vy})²) = ${speed} m/s.`,
+     `In ${p.t} s gli spostamenti sono Δx = (${p.u} + (${p.vx})) × ${p.t} = ${xSpeed*p.t} m e Δy = ${p.vy*p.t} m. La diagonale misura √((${xSpeed*p.t})² + (${p.vy*p.t})²) = ${distance} m.`
+   ],{drag:p.u*p.t,dx:xSpeed*p.t,dy:p.vy*p.t});
+ },
+ 'Meccanica galileiana, assi paralleli senza rotazione, nastro piano sufficientemente esteso e velocità costanti. Il robot parte dall’origine. Se vₓ e vᵧ sono entrambi nulli il robot è fermo rispetto al pavimento e la direzione della risultante è indefinita.');
 function add(id,visual,controls,theory,formulas,method,solve,limits='Modello ideale con ipotesi esplicite. Dimensioni del disegno e velocità di rappresentazione sono adattate alla lettura.'){D(id,{visual,controls,theory,formulas:formulas.map(([f,t,u=''])=>[f,t,u,limits]),method:method.split(';'),limits,solve});}
 add('pendulum','pendulum',[c('length','Lunghezza',0.2,3,0.1,1,'m'),c('angle','Ampiezza iniziale piccola',2,12,1,8,'°'),c('g','Accelerazione di gravità',1.6,12,0.1,9.8,'m/s²')],
  'Il pendolo semplice è una massa puntiforme appesa a un filo ideale. La componente tangenziale del peso dà il richiamo; per piccoli angoli sinθ≈θ e il moto è armonico. Il periodo dipende da lunghezza e gravità, non dalla massa, in queste ipotesi. Per grandi ampiezze il periodo cresce e la formula approssimata perde precisione. Energia potenziale e cinetica si scambiano senza dissipazioni nel modello. Confrontare periodi ottenuti da più oscillazioni riduce l’effetto relativo dell’incertezza del cronometro. L’esperimento permette di distinguere un’approssimazione fisica da un’identità matematica.',
