@@ -147,3 +147,5 @@ La [revisione dei contenuti del 26 novembre 2026](Docs/verifica-contenuti-2026-1
 
 Il progetto è distribuito con licenza [MIT](LICENSE). Copyright © 2026 Alberto Baroni.
 
+Le dipendenze, i runtime opzionali e le fonti esterne sono documentate in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
